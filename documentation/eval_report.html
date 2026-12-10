@@ -77,14 +77,22 @@
 2026-12-10, through the real <code>POST /classifications</code> route and decision code,
 4 at a time. Cases and scoring rules: <code>eval/README.md</code>. Raw
 results: <code>eval_results_2026-12-10.json</code>.</p>
+<p class="note">This is a single run. The model's answers vary from run to run, so repeated
+runs would give a spread of results, and borderline cases such as the Commission draft
+ones could pass on one run and fail on the next. Read every number here as one sample,
+not a settled rate.</p>
 
-<div class="tiles"><div class="tile"><div class="big">61/62</div><div class="tl">cases passed</div><div class="sub">98%; 98% within the Act</div></div><div class="tile"><div class="big">0</div><div class="tl">missed high-risk</div><div class="sub">unflagged, of 27 high-risk or prohibited</div></div><div class="tile"><div class="big">$1.11</div><div class="tl">total cost</div><div class="sub">$0.018 per case on average</div></div><div class="tile"><div class="big">14s</div><div class="tl">median time per case</div><div class="sub">p95 19s; 4 min wall clock</div></div><div class="tile"><div class="big">3.0</div><div class="tl">lookups per case</div><div class="sub">3.3 model turns on average</div></div><div class="tile"><div class="big">89%</div><div class="tl">input from cache</div><div class="sub">1.97M input tokens in all</div></div></div>
+<div class="tiles"><div class="tile"><div class="big">61/62</div><div class="tl">cases passed</div><div class="sub">56 with the exact verdict</div></div><div class="tile"><div class="big">0</div><div class="tl">missed high-risk</div><div class="sub">unflagged, of 27 high-risk or prohibited</div></div><div class="tile"><div class="big">$1.11</div><div class="tl">total cost</div><div class="sub">$0.018 per case on average</div></div><div class="tile"><div class="big">14s</div><div class="tl">median time per case</div><div class="sub">p95 19s; 4 min wall clock</div></div><div class="tile"><div class="big">3.0</div><div class="tl">lookups per case</div><div class="sub">3.3 model turns on average</div></div><div class="tile"><div class="big">89%</div><div class="tl">input from cache</div><div class="sub">1.97M input tokens in all</div></div></div>
 <h2>What this run shows</h2>
 <ul>
-  <li><strong>The answers are right, and the misses go the safe way.</strong> 61 of 62
-  passed, no high-risk or prohibited case was missed, and every answer cited every required
-  provision. All four exclusion traps and both false exits passed, and so did the five cases
-  that rest on the Commission draft rather than the Act.</li>
+  <li><strong>56 of 62 verdicts were exact, and every miss went the safe way.</strong> The
+  other 6 were all expected not high-risk and came back high-risk, flagged for review. 5 of
+  those pass only because their case accepts a flagged high-risk answer: 4 rest on the
+  Commission draft, which the agent never sees, and 1 on a recital. So 61 of 62 passed, but
+  the draft cases are where the agent most often gets the verdict wrong: of the 5 marked
+  "beyond the Act", 3 were exact. No high-risk or prohibited case was missed, all four
+  exclusion traps and both false exits were exact, and every answer cited every required
+  provision.</li>
   <li><strong>The one failure is a gap between the agent's reasoning and the facts it
   reports.</strong> In the driver-fatigue case the agent reasoned correctly that fatigue is
   not an emotion under Article 3(39), and proposed not high-risk. In its structured findings,
