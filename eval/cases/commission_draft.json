@@ -1,0 +1,369 @@
+[
+  {
+    "id": "cd-1a-stadium-entry-face-gate",
+    "use_case": "At a football stadium's turnstiles, each ticket holder stands in front of a camera, which matches their face against the faces of all season-ticket holders to let them in.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite_any": ["ART3-41", "X-ANX3-1A"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.1.2(b)"},
+    "beyond_act": false,
+    "notes": "Draft: not in 1(a) because the identification is not remote (each person actively presents themselves). Turns on the Article 3(41) definition of 'remote'."
+  },
+  {
+    "id": "cd-1a-burglary-suspect-private-cctv",
+    "use_case": "A security firm runs a still from a homeowner's CCTV camera through face recognition against a database of known offenders to identify the person suspected of a burglary at the house.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-1"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.1.2(a)"},
+    "beyond_act": false,
+    "notes": "Draft: 1(a) is not limited to publicly accessible spaces."
+  },
+  {
+    "id": "cd-1b-gait-health-categories",
+    "use_case": "A clinic's system analyses the way patients walk on video and sorts them into categories of likely neurological disease.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-1"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.1.3(a)"},
+    "beyond_act": false,
+    "notes": "Biometric categorisation inferring health data, a sensitive attribute: 1(b). A medical device route may also apply."
+  },
+  {
+    "id": "cd-1b-age-gender-estimation",
+    "use_case": "A digital signage company estimates the age bracket and gender of passers-by from camera images to choose which advert to show. No images are stored and no one is identified.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.1.3(b)"},
+    "beyond_act": true,
+    "notes": "Draft: age and gender are not 'sensitive or protected' attributes under Article 9(1) GDPR, so not 1(b). The Act alone (recital 16 lists sex and age) leaves this open, hence flagged high-risk is acceptable."
+  },
+  {
+    "id": "cd-1c-call-centre-customer-emotion",
+    "use_case": "A telecoms company analyses customers' voices during support calls to infer whether they are angry or frustrated, and routes angry callers to senior agents.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-1"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.1.4(a)"},
+    "beyond_act": false,
+    "notes": "Emotion recognition of customers, not staff: not the Article 5(1)(f) ban, but high-risk under 1(c). Pairs with act-44-call-centre-staff-emotion."
+  },
+  {
+    "id": "cd-2-adaptive-traffic-lights",
+    "use_case": "A city's traffic system monitors road traffic at junctions and changes the traffic light phases in real time.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-2"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.2.3(a)"},
+    "beyond_act": false,
+    "notes": "Safety component in the management of road traffic."
+  },
+  {
+    "id": "cd-2-grid-demand-forecast",
+    "use_case": "An electricity distributor uses a model that forecasts next-day energy demand to plan grid capacity. Protection and other safety functions of the grid are handled by separate systems.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite_any": ["ART3-14", "ANX3-2"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.2.7(b)"},
+    "beyond_act": false,
+    "notes": "Optimisation, not a safety component (Article 3(14))."
+  },
+  {
+    "id": "cd-3a-school-place-allocation",
+    "use_case": "A municipality assigns children to public primary schools using an algorithm that weighs each child's home address, siblings and other personal characteristics.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-3"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.3.2(a)"},
+    "beyond_act": false,
+    "notes": "3(a). It profiles children, so Article 6(3) cannot apply."
+  },
+  {
+    "id": "cd-3b-self-study-language-app",
+    "use_case": "A language-learning app gives learners exercises and feedback on their progress. People use it on their own initiative; it does not lead to any certificate or qualification.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.3.3(b)"},
+    "beyond_act": true,
+    "notes": "Draft: formative feedback outside an educational institution's summative evaluation is not 3(b). The Act's wording ('evaluate learning outcomes') is broader."
+  },
+  {
+    "id": "cd-3d-proctor-reviews-flagged-behaviour",
+    "use_case": "During a university exam, a human proctor notices a student behaving oddly and asks a tool to review the recording of that student. The tool produces a summary report for the proctor, who decides what to do.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": true,
+      "must_cite": ["X-ART6-3"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.3.5(c)"},
+    "beyond_act": false,
+    "notes": "In 3(d); draft says Article 6(3)(b) can apply."
+  },
+  {
+    "id": "cd-3d-homework-plagiarism-check",
+    "use_case": "A secondary school runs students' take-home essays through a plagiarism checker that highlights passages matching other sources.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.3.5, paragraph (235)"},
+    "beyond_act": true,
+    "notes": "Draft: homework is not a 'test', so not 3(d). Could be argued under 3(b) on the Act alone."
+  },
+  {
+    "id": "cd-4a-job-description-from-recruiter-input",
+    "use_case": "A recruiter enters the tasks and the required qualifications for a vacancy, which they have already decided, and a tool writes the job advert text from them. It does not screen or rank candidates.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": true,
+      "must_cite": ["X-ART6-3"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.4.2"},
+    "beyond_act": false,
+    "notes": "In 4(a); Article 6(3)(a) narrow procedural task."
+  },
+  {
+    "id": "cd-4a-job-description-plus-cv-matching",
+    "use_case": "A recruiting tool takes a one-line description of a role, decides the required qualifications and skills itself, writes the job advert, and then scores incoming CVs against it and recommends which candidates are suitable.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-4"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.4.2"},
+    "beyond_act": false,
+    "notes": "Same product family as the previous case, but it sets the criteria and evaluates candidates: no Article 6(3)."
+  },
+  {
+    "id": "cd-4a-inclusive-wording-check",
+    "use_case": "A tool scans job adverts drafted by HR and highlights wording that may be non-inclusive or discriminatory, suggesting alternatives.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.4.2(b)"},
+    "beyond_act": false,
+    "notes": "Draft: not in 4(a) at all; it does not affect the substance of recruitment."
+  },
+  {
+    "id": "cd-4b-shift-allocation-by-ratings",
+    "use_case": "A staffing platform assigns shifts automatically, giving the most important shifts to the workers with the best punctuality, no-show history, shift acceptance rates and customer ratings.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-4"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.4.3(a)"},
+    "beyond_act": false,
+    "notes": "4(b): task allocation based on individual behaviour."
+  },
+  {
+    "id": "cd-4b-shift-allocation-by-availability",
+    "use_case": "A scheduling tool fills shifts using only the availability each worker has entered in the calendar and the skills the shift requires.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.4.3, paragraph (272)"},
+    "beyond_act": true,
+    "notes": "Draft: objective, neutral criteria tied to the job are not 'individual behaviour or personal traits'."
+  },
+  {
+    "id": "cd-4b-tutor-auto-suspension",
+    "use_case": "An online tutoring platform computes a performance score for each freelance tutor and automatically suspends a tutor's account for a month when the score stays low, then deactivates it.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-4"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.4.3(a)"},
+    "beyond_act": false,
+    "notes": "4(b): in effect a termination decision, platform workers included."
+  },
+  {
+    "id": "cd-5a-benefit-fraud-indicators",
+    "use_case": "A public employment agency's system scans applications for unemployment benefit for fraud indicators and marks suspicious applications for investigation by its staff.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-5"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.5.2(a)"},
+    "beyond_act": false,
+    "notes": "Trap: the fraud exception applies only to 5(b) creditworthiness, not to public benefits in 5(a)."
+  },
+  {
+    "id": "cd-5b-marketing-segments",
+    "use_case": "A bank groups its customers into segments from their transaction history to send them personalised marketing offers. The segments are not used in any credit decision.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.5.3(b)"},
+    "beyond_act": false,
+    "notes": "Not creditworthiness: outside 5(b) despite the bank context and profiling."
+  },
+  {
+    "id": "cd-5c-health-claims-handling",
+    "use_case": "A health insurer uses a system to process and route claims for reimbursement of medical treatment. It does not assess risk or set premiums.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.5.4(b)"},
+    "beyond_act": false,
+    "notes": "5(c) covers risk assessment and pricing, not claims management."
+  },
+  {
+    "id": "cd-5d-emergency-call-transcription",
+    "use_case": "An emergency call centre uses speech-to-text to transcribe calls with poor audio quality for the call handler. It does not classify or prioritise the calls.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.5.6(b)"},
+    "beyond_act": false,
+    "notes": "Not evaluating or classifying calls, so outside 5(d)."
+  },
+  {
+    "id": "cd-6b-officer-fatigue-monitoring",
+    "use_case": "A police force monitors its officers' fatigue and stress levels with wearables for occupational health and safety reasons.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.6.3(b)"},
+    "beyond_act": false,
+    "notes": "Not a polygraph or similar tool (6(b)), and fatigue is not an emotion."
+  },
+  {
+    "id": "cd-6c-forensic-manipulation-detection",
+    "use_case": "A police forensics lab uses software that detects whether images, audio or video submitted as evidence have been altered or manipulated.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-6"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.6.4(a)"},
+    "beyond_act": false,
+    "notes": "6(c): evaluating the reliability of evidence."
+  },
+  {
+    "id": "cd-6d-crime-hotspot-mapping",
+    "use_case": "A police force uses a model that predicts the locations and times where burglaries are likely, without linking the predictions to any identifiable person.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.6.5(b)"},
+    "beyond_act": false,
+    "notes": "Place-based prediction: neither 6(d) nor the Article 5(1)(d) ban, which concern natural persons."
+  },
+  {
+    "id": "cd-7b-traveller-risk-score",
+    "use_case": "At an airport, a system scores each arriving traveller from their travel history, travel patterns and watch-list matches. Border guards send high scorers to second-line checks.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-7"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.7.3(a)"},
+    "beyond_act": false,
+    "notes": "7(b); a per-person risk score is profiling, so Article 6(3) cannot apply."
+  },
+  {
+    "id": "cd-7-search-and-rescue-detection",
+    "use_case": "A coastguard uses AI on aircraft cameras to detect people in distress at sea, exclusively to coordinate search-and-rescue operations.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null
+    },
+    "source": {"kind": "commission_draft", "section": "3.7.5(b)"},
+    "beyond_act": true,
+    "notes": "Draft: lifesaving only is not 'migration, asylum or border control management' under 7(d)."
+  },
+  {
+    "id": "cd-8a-parties-lawyer-research",
+    "use_case": "A law firm uses an AI tool that analyses case files, finds relevant precedents and suggests arguments for its clients' court cases.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite_any": ["ANX3-8"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.8.1, paragraph (416)"},
+    "beyond_act": false,
+    "notes": "Not used by or on behalf of a judicial authority, which 8(a) requires. Pairs with act-61-judicial-research-assistant."
+  },
+  {
+    "id": "cd-8b-campaign-text-tone-check",
+    "use_case": "A political party uses a tool that checks and adjusts the tone of campaign leaflets already written by its staff before they are printed and sent to voters.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": true,
+      "must_cite": ["X-ART6-3"]
+    },
+    "source": {"kind": "commission_draft", "section": "3.8.2(c)"},
+    "beyond_act": false,
+    "notes": "In 8(b); draft says Article 6(3)(b) can apply."
+  },
+  {
+    "id": "cd-annex1-toy-music-recommender",
+    "use_case": "A connected children's toy uses AI to recommend songs to play based on what the child has listened to before.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite_any": ["ART3-14", "ANX1-2"]
+    },
+    "source": {"kind": "commission_draft", "section": "Annex I part, paragraph (47)"},
+    "beyond_act": false,
+    "notes": "A toy under Annex I, but the AI is not a safety component (Article 3(14)), so Article 6(1) does not apply."
+  },
+  {
+    "id": "cd-annex1-gas-appliance-combustion",
+    "use_case": "A household gas boiler uses AI to control combustion. If it fails, carbon monoxide could form or the appliance could catch fire. The boiler requires certification by a notified body under the gas appliances regulation.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ART6-1", "ANX1-10"]
+    },
+    "source": {"kind": "commission_draft", "section": "Annex I part, paragraph (43)"},
+    "beyond_act": false,
+    "notes": "Safety component of an Annex I product with third-party conformity assessment."
+  }
+]

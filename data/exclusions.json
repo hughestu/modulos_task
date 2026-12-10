@@ -1,0 +1,238 @@
+[
+  {
+    "id": "ART2-3",
+    "provision": "Article 2(3)",
+    "quote_type": "binding_exclusion",
+    "effect": "out_of_scope",
+    "applies_to": [
+      "ALL"
+    ],
+    "parent": null,
+    "content": "3. This Regulation does not apply to areas outside the scope of Union law, and shall not, in any event, affect the competences of the Member States concerning national security, regardless of the type of entity entrusted by the Member States with carrying out tasks in relation to those competences.\nThis Regulation does not apply to AI systems where and in so far they are placed on the market, put into service, or used with or without modification exclusively for military, defence or national security purposes, regardless of the type of entity carrying out those activities.\nThis Regulation does not apply to AI systems which are not placed on the market or put into service in the Union, where the output is used in the Union exclusively for military, defence or national security purposes, regardless of the type of entity carrying out those activities."
+  },
+  {
+    "id": "ART2-4",
+    "provision": "Article 2(4)",
+    "quote_type": "binding_exclusion",
+    "effect": "out_of_scope",
+    "applies_to": [
+      "ALL"
+    ],
+    "parent": null,
+    "content": "4. This Regulation applies neither to public authorities in a third country nor to international organisations falling within the scope of this Regulation pursuant to paragraph 1, where those authorities or organisations use AI systems in the framework of international cooperation or agreements for law enforcement and judicial cooperation with the Union or with one or more Member States, provided that such a third country or international organisation provides adequate safeguards with respect to the protection of fundamental rights and freedoms of individuals."
+  },
+  {
+    "id": "ART2-6",
+    "provision": "Article 2(6)",
+    "quote_type": "binding_exclusion",
+    "effect": "out_of_scope",
+    "applies_to": [
+      "ALL"
+    ],
+    "parent": null,
+    "content": "6. This Regulation does not apply to AI systems or AI models, including their output, specifically developed and put into service for the sole purpose of scientific research and development."
+  },
+  {
+    "id": "ART2-8",
+    "provision": "Article 2(8)",
+    "quote_type": "binding_exclusion",
+    "effect": "out_of_scope",
+    "applies_to": [
+      "ALL"
+    ],
+    "parent": null,
+    "content": "8. This Regulation does not apply to any research, testing or development activity regarding AI systems or AI models prior to their being placed on the market or put into service. Such activities shall be conducted in accordance with applicable Union law. Testing in real world conditions shall not be covered by that exclusion."
+  },
+  {
+    "id": "ART2-10",
+    "provision": "Article 2(10)",
+    "quote_type": "binding_exclusion",
+    "effect": "out_of_scope",
+    "applies_to": [
+      "ALL"
+    ],
+    "parent": null,
+    "content": "10. This Regulation does not apply to obligations of deployers who are natural persons using AI systems in the course of a purely personal non-professional activity."
+  },
+  {
+    "id": "ART2-12",
+    "provision": "Article 2(12)",
+    "quote_type": "binding_exclusion",
+    "effect": "no_exit_for_high_risk",
+    "applies_to": [
+      "ALL"
+    ],
+    "parent": null,
+    "content": "12. This Regulation does not apply to AI systems released under free and open-source licences, unless they are placed on the market or put into service as high-risk AI systems or as an AI system that falls under Article 5 or 50."
+  },
+  {
+    "id": "X-ART6-3",
+    "provision": "Article 6(3), first and second subparagraphs",
+    "quote_type": "binding_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-1",
+      "ANX3-2",
+      "ANX3-3",
+      "ANX3-4",
+      "ANX3-5",
+      "ANX3-6",
+      "ANX3-7",
+      "ANX3-8"
+    ],
+    "parent": "ART6-3",
+    "content": "3. By derogation from paragraph 2, an AI system referred to in Annex III shall not be considered to be high-risk where it does not pose a significant risk of harm to the health, safety or fundamental rights of natural persons, including by not materially influencing the outcome of decision making.\nThe first subparagraph shall apply where any of the following conditions is fulfilled:\n(a) the AI system is intended to perform a narrow procedural task;\n(b) the AI system is intended to improve the result of a previously completed human activity;\n(c) the AI system is intended to detect decision-making patterns or deviations from prior decision-making patterns and is not meant to replace or influence the previously completed human assessment, without proper human review; or\n(d) the AI system is intended to perform a preparatory task to an assessment relevant for the purposes of the use cases listed in Annex III."
+  },
+  {
+    "id": "X-ART6-3-PROFILING",
+    "provision": "Article 6(3), third subparagraph",
+    "quote_type": "binding_override",
+    "effect": "stays_high_risk",
+    "applies_to": [
+      "ANX3-1",
+      "ANX3-2",
+      "ANX3-3",
+      "ANX3-4",
+      "ANX3-5",
+      "ANX3-6",
+      "ANX3-7",
+      "ANX3-8"
+    ],
+    "parent": "ART6-3",
+    "content": "Notwithstanding the first subparagraph, an AI system referred to in Annex III shall always be considered to be high-risk where the AI system performs profiling of natural persons."
+  },
+  {
+    "id": "X-ART3-40",
+    "provision": "Article 3(40)",
+    "quote_type": "binding_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": "ART3-40",
+    "content": "unless it is ancillary to another commercial service and strictly necessary for objective technical reasons"
+  },
+  {
+    "id": "X-ANX3-1A",
+    "provision": "Annex III, point 1(a), second subparagraph",
+    "quote_type": "binding_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": "ANX3-1",
+    "content": "This shall not include AI systems intended to be used for biometric verification the sole purpose of which is to confirm that a specific natural person is the person he or she claims to be"
+  },
+  {
+    "id": "X-ANX3-5B",
+    "provision": "Annex III, point 5(b)",
+    "quote_type": "binding_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-5"
+    ],
+    "parent": "ANX3-5",
+    "content": "with the exception of AI systems used for the purpose of detecting financial fraud"
+  },
+  {
+    "id": "X-ANX3-7D",
+    "provision": "Annex III, point 7(d)",
+    "quote_type": "binding_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-7"
+    ],
+    "parent": "ANX3-7",
+    "content": "with the exception of the verification of travel documents."
+  },
+  {
+    "id": "X-ANX3-8B",
+    "provision": "Annex III, point 8(b), second sentence",
+    "quote_type": "binding_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-8"
+    ],
+    "parent": "ANX3-8",
+    "content": "This does not include AI systems to the output of which natural persons are not directly exposed, such as tools used to organise, optimise or structure political campaigns from an administrative or logistical point of view."
+  },
+  {
+    "id": "X-RCT-16",
+    "provision": "Recital 16",
+    "quote_type": "recital_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ART3-40",
+      "ANX3-1"
+    ],
+    "parent": "RCT-16",
+    "content": "This does not include biometric categorisation systems that are a purely ancillary feature intrinsically linked to another commercial service, meaning that the feature cannot, for objective technical reasons, be used without the principal service, and the integration of that feature or functionality is not a means to circumvent the applicability of the rules of this Regulation. For example, filters categorising facial or body features used on online marketplaces could constitute such an ancillary feature as they can be used only in relation to the principal service which consists in selling a product by allowing the consumer to preview the display of the product on him or herself and help the consumer to make a purchase decision. Filters used on online social network services which categorise facial or body features to allow users to add or modify pictures or videos could also be considered to be ancillary feature as such filter cannot be used without the principal service of the social network services consisting in the sharing of content online."
+  },
+  {
+    "id": "X-RCT-18",
+    "provision": "Recital 18",
+    "quote_type": "recital_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ART3-39",
+      "ANX3-1"
+    ],
+    "parent": "RCT-18",
+    "content": "It does not include physical states, such as pain or fatigue, including, for example, systems used in detecting the state of fatigue of professional pilots or drivers for the purpose of preventing accidents. This does also not include the mere detection of readily apparent expressions, gestures or movements, unless they are used for identifying or inferring emotions."
+  },
+  {
+    "id": "X-RCT-54",
+    "provision": "Recital 54",
+    "quote_type": "recital_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": "RCT-54",
+    "content": "Biometric systems which are intended to be used solely for the purpose of enabling cybersecurity and personal data protection measures should not be considered to be high-risk AI systems."
+  },
+  {
+    "id": "X-RCT-55",
+    "provision": "Recital 55",
+    "quote_type": "recital_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-2"
+    ],
+    "parent": "RCT-55",
+    "content": "Components intended to be used solely for cybersecurity purposes should not qualify as safety components."
+  },
+  {
+    "id": "X-RCT-58",
+    "provision": "Recital 58",
+    "quote_type": "recital_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-5"
+    ],
+    "parent": "RCT-58",
+    "content": "However, AI systems provided for by Union law for the purpose of detecting fraud in the offering of financial services and for prudential purposes to calculate credit institutions’ and insurance undertakings’ capital requirements should not be considered to be high-risk under this Regulation."
+  },
+  {
+    "id": "X-RCT-59",
+    "provision": "Recital 59",
+    "quote_type": "recital_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-6"
+    ],
+    "parent": "RCT-59",
+    "content": "AI systems specifically intended to be used for administrative proceedings by tax and customs authorities as well as by financial intelligence units carrying out administrative tasks analysing information pursuant to Union anti-money laundering law should not be classified as high-risk AI systems used by law enforcement authorities for the purpose of prevention, detection, investigation and prosecution of criminal offences."
+  },
+  {
+    "id": "X-RCT-61",
+    "provision": "Recital 61",
+    "quote_type": "recital_exclusion",
+    "effect": "not_high_risk",
+    "applies_to": [
+      "ANX3-8"
+    ],
+    "parent": "RCT-61",
+    "content": "The classification of AI systems as high-risk should not, however, extend to AI systems intended for purely ancillary administrative activities that do not affect the actual administration of justice in individual cases, such as anonymisation or pseudonymisation of judicial decisions, documents or data, communication between personnel, administrative tasks."
+  }
+]

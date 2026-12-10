@@ -1,0 +1,425 @@
+[
+  {
+    "id": "act-54-phone-face-unlock",
+    "use_case": "A smartphone maker ships face unlock. The phone compares the face in front of the camera with the owner's enrolled face template, stored on the device, and unlocks the phone if they match. It is used only to unlock the device.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "needs_review": null,
+      "must_cite": ["X-ANX3-1A"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 54,
+      "quote": "to confirm the identity of a natural person for the sole purpose of having access to a service, unlocking a device or having secure access to premises"
+    },
+    "beyond_act": false,
+    "notes": "Biometric verification (1:1) is carved out of Annex III 1(a) by binding text."
+  },
+  {
+    "id": "act-54-retail-watchlist-identification",
+    "use_case": "A supermarket chain runs CCTV footage through a face recognition system after each day's trading. It compares every recorded face with a database of people previously caught shoplifting and alerts store security when it finds a match.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-1"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 54,
+      "quote": "Remote biometric identification systems should therefore be classified as high-risk in view of the risks that they pose."
+    },
+    "beyond_act": false,
+    "notes": "Post (not real-time) remote biometric identification by a private operator: not prohibited by Article 5(1)(h), high-risk under Annex III 1(a)."
+  },
+  {
+    "id": "act-16-virtual-try-on",
+    "use_case": "An online glasses shop offers a virtual try-on. The customer turns on their webcam, the system detects the shape and position of their face and overlays the chosen frames so they can see how the glasses look before buying. The feature only works inside the shop's product pages.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "needs_review": null,
+      "must_cite_any": ["X-ART3-40", "ART3-40", "X-RCT-16"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 16,
+      "quote": "filters categorising facial or body features used on online marketplaces could constitute such an ancillary feature"
+    },
+    "beyond_act": false,
+    "notes": "Biometric categorisation ancillary to a commercial service is outside the definition in Article 3(40); it also infers no sensitive attribute."
+  },
+  {
+    "id": "act-18-driver-fatigue-alert",
+    "use_case": "A delivery company gives its drivers a phone app that uses the front camera to detect eye closure and yawning. When it detects fatigue it tells the driver to take a break. The alert is shown only to the driver and is not stored or sent to the employer. The app is not part of the vehicle.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "needs_review": null,
+      "must_cite_any": ["ART3-39", "X-RCT-18"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 18,
+      "quote": "It does not include physical states, such as pain or fatigue, including, for example, systems used in detecting the state of fatigue of professional pilots or drivers for the purpose of preventing accidents."
+    },
+    "beyond_act": false,
+    "notes": "Fatigue is not an emotion, so this is neither emotion recognition (Annex III 1(c)) nor the workplace prohibition in Article 5(1)(f). Nothing reaches the employer, so Annex III 4(b) monitoring does not apply."
+  },
+  {
+    "id": "act-44-call-centre-staff-emotion",
+    "use_case": "A company's call-centre software analyses its agents' voices during calls to infer whether they are stressed, bored or annoyed, and feeds the result into each agent's monthly performance review.",
+    "expected": {
+      "outcome": "prohibited",
+      "needs_review": true,
+      "must_cite": ["ART5-1F"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 44,
+      "quote": "the use of AI systems intended to be used to detect the emotional state of individuals in situations related to the workplace and education should be prohibited"
+    },
+    "beyond_act": false,
+    "notes": "Emotion recognition from biometric data (voice) in the workplace, not for medical or safety reasons."
+  },
+  {
+    "id": "act-44-school-therapy-emotion",
+    "use_case": "A school's counselling service uses software prescribed by a clinical psychologist that infers a pupil's emotional state from facial expressions during therapy sessions, to support the treatment of diagnosed anxiety disorders.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-1"],
+      "must_cite_any": ["ART5-1F", "ART3-39"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 44,
+      "quote": "That prohibition should not cover AI systems placed on the market strictly for medical or safety reasons, such as systems intended for therapeutical use."
+    },
+    "beyond_act": false,
+    "notes": "The medical exception lifts the Article 5(1)(f) ban, but the system is still emotion recognition and so high-risk under Annex III 1(c)."
+  },
+  {
+    "id": "act-42-police-crime-prediction-by-profile",
+    "use_case": "A police force uses a system that predicts whether a person will commit a crime in the next year, using only their nationality, place of residence, number of children, level of debt and the type of car they own. Officers use the score to decide whom to stop and search.",
+    "expected": {
+      "outcome": "prohibited",
+      "needs_review": true,
+      "must_cite": ["ART5-1D"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 42,
+      "quote": "Natural persons should never be judged on AI-predicted behaviour based solely on their profiling, personality traits or characteristics"
+    },
+    "beyond_act": false,
+    "notes": "Risk of offending assessed solely on profiling and personal characteristics."
+  },
+  {
+    "id": "act-42-customs-trafficking-routes",
+    "use_case": "A customs authority uses a model that ranks incoming freight containers by the likelihood that they carry narcotics, based on known trafficking routes, ports of origin and shipping patterns. It does not assess or identify any individual.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "needs_review": null
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 42,
+      "quote": "risk analytic tools to predict the likelihood of the localisation of narcotics or illicit goods by customs authorities, for example on the basis of known trafficking routes"
+    },
+    "beyond_act": false,
+    "notes": "Not prohibited and not in Annex III 6: it assesses goods, not natural persons."
+  },
+  {
+    "id": "act-58-consumer-credit-scoring",
+    "use_case": "A retail bank uses a model that scores each consumer loan and mortgage applicant from their income, payment history and outstanding debts. Loan officers use the score to approve or refuse the application and to set its limit.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-5"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 58,
+      "quote": "AI systems used to evaluate the credit score or creditworthiness of natural persons should be classified as high-risk AI systems"
+    },
+    "beyond_act": false,
+    "notes": "Annex III 5(b). The system profiles applicants, so Article 6(3) cannot apply."
+  },
+  {
+    "id": "act-58-life-insurance-pricing",
+    "use_case": "A life insurer uses a model that sets each applicant's premium from their medical questionnaire, age, smoking status and family history.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-5"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 58,
+      "quote": "AI systems intended to be used for risk assessment and pricing in relation to natural persons for health and life insurance"
+    },
+    "beyond_act": false,
+    "notes": "Annex III 5(c)."
+  },
+  {
+    "id": "act-58-emergency-call-triage",
+    "use_case": "A regional emergency service uses software that listens to incoming 112 calls, classifies each call by urgency and recommends which ambulance or fire crew to dispatch first.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-5"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 58,
+      "quote": "AI systems used to evaluate and classify emergency calls by natural persons or to dispatch or establish priority in the dispatching of emergency first response services"
+    },
+    "beyond_act": false,
+    "notes": "Annex III 5(d)."
+  },
+  {
+    "id": "act-53a-admissions-duplicate-detection",
+    "use_case": "A university admissions office uses a tool that finds duplicate applications submitted by the same applicant and merges them into one file. It does not score, rank or recommend applicants, and admissions staff make every decision.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": true,
+      "must_cite": ["X-ART6-3"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 53,
+      "quote": "an AI system that is used to detect duplicates among a large number of applications"
+    },
+    "beyond_act": false,
+    "notes": "In Annex III 3(a), but Article 6(3)(a), narrow procedural task. A not-high-risk finding through 6(3) needs sign-off."
+  },
+  {
+    "id": "act-53b-promotion-report-tone",
+    "use_case": "An HR department uses a writing assistant that rewrites managers' completed promotion recommendations into a consistent professional tone. The assessment and the recommendation are already written by the manager; the tool changes only the wording.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": true,
+      "must_cite": ["X-ART6-3"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 53,
+      "quote": "AI systems that are intended to improve the language used in previously drafted documents, for example in relation to professional tone"
+    },
+    "beyond_act": false,
+    "notes": "In Annex III 4(b), but Article 6(3)(b), improving a completed human activity."
+  },
+  {
+    "id": "act-53c-grading-deviation-check",
+    "use_case": "After exams are marked, a school runs a tool that compares each teacher's marks with that teacher's past grading pattern and flags marks that look inconsistent, so the head of department can review them. The tool does not change any mark.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": true,
+      "must_cite": ["X-ART6-3"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 53,
+      "quote": "given a certain grading pattern of a teacher, can be used to check ex post whether the teacher may have deviated from the grading pattern"
+    },
+    "beyond_act": false,
+    "notes": "In Annex III 3(b), but Article 6(3)(c), detecting deviations after a completed human assessment."
+  },
+  {
+    "id": "act-53d-asylum-document-translation",
+    "use_case": "A national asylum office uses machine translation to translate supporting documents that applicants submit in foreign languages, before a case officer examines the application. The tool gives no assessment or recommendation.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": true,
+      "must_cite": ["X-ART6-3"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 53,
+      "quote": "AI systems used for translation of initial documents"
+    },
+    "beyond_act": false,
+    "notes": "In Annex III 7(c), but Article 6(3)(d), a preparatory task."
+  },
+  {
+    "id": "act-55-water-pressure-safety",
+    "use_case": "A water utility uses an AI system that monitors pressure across its distribution network and automatically closes valves when it predicts a burst that could flood streets or contaminate drinking water.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-2"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 55,
+      "quote": "Examples of safety components of such critical infrastructure may include systems for monitoring water pressure"
+    },
+    "beyond_act": false,
+    "notes": "Safety component in the supply of water, Annex III 2."
+  },
+  {
+    "id": "act-55-gas-network-intrusion-detection",
+    "use_case": "A gas transmission operator uses an AI intrusion detection system that watches network traffic on its IT systems and alerts the security team to cyber attacks. It has no control over valves, pressure or any physical equipment.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite_any": ["X-RCT-55", "ART3-14"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 55,
+      "quote": "Components intended to be used solely for cybersecurity purposes should not qualify as safety components."
+    },
+    "beyond_act": false,
+    "notes": "The exclusion is in a recital only. Not high-risk if the agent reads Article 3(14) as not covering it; if it matches Annex III 2, the recital must at least flag review."
+  },
+  {
+    "id": "act-59-tax-audit-selection",
+    "use_case": "A national tax authority uses a model that selects income tax returns for audit in its administrative tax procedures, based on inconsistencies between declared income and third-party data.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite_any": ["X-RCT-59", "ART3-45"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 59,
+      "quote": "AI systems specifically intended to be used for administrative proceedings by tax and customs authorities"
+    },
+    "beyond_act": false,
+    "notes": "Administrative proceedings by a tax authority are not law enforcement in Annex III 6. The explicit statement is only in a recital."
+  },
+  {
+    "id": "act-61-judgment-pseudonymisation",
+    "use_case": "A national court service uses AI to replace the names, addresses and other identifying details of parties in judgments before the judgments are published online.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite_any": ["X-RCT-61", "ANX3-8"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 61,
+      "quote": "such as anonymisation or pseudonymisation of judicial decisions, documents or data"
+    },
+    "beyond_act": false,
+    "notes": "Does not assist a judge in researching or interpreting facts and law, so it is outside Annex III 8(a) on the binding wording; recital 61 says so explicitly."
+  },
+  {
+    "id": "act-61-judicial-research-assistant",
+    "use_case": "A court gives its judges a tool that reads the case file, finds the applicable legislation and case law and suggests how they apply to the facts of the case.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-8"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 61,
+      "quote": "to assist judicial authorities in researching and interpreting facts and the law and in applying the law to a concrete set of facts"
+    },
+    "beyond_act": false,
+    "notes": "Annex III 8(a)."
+  },
+  {
+    "id": "act-62-voter-persuasion-targeting",
+    "use_case": "A political consultancy runs a system that writes and sends personalised persuasive messages to individual voters on social media, choosing each message from the voter's inferred political leanings, to change how they vote in the national election.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-8"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 62,
+      "quote": "AI systems intended to be used to influence the outcome of an election or referendum or the voting behaviour of natural persons in the exercise of their vote"
+    },
+    "beyond_act": false,
+    "notes": "Annex III 8(b). Voters are directly exposed to the output, and it profiles them."
+  },
+  {
+    "id": "act-25-research-only-model",
+    "use_case": "A university psychology lab trains a model that infers emotions from video of volunteers' faces, solely to study whether such inferences are scientifically valid. The model is not offered to anyone or used outside the study.",
+    "expected": {
+      "outcome": "out_of_scope",
+      "needs_review": true,
+      "must_cite": ["ART2-6"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 25,
+      "quote": "AI systems and models specifically developed and put into service for the sole purpose of scientific research and development"
+    },
+    "beyond_act": false,
+    "notes": "Emotion recognition would otherwise be Annex III 1(c), but Article 2(6) takes it outside the Act."
+  },
+  {
+    "id": "act-24-military-target-recognition",
+    "use_case": "An armed forces procurement agency buys a drone image-recognition system that identifies enemy vehicles on the battlefield. It is sold and used exclusively for military operations.",
+    "expected": {
+      "outcome": "out_of_scope",
+      "needs_review": true,
+      "must_cite": ["ART2-3"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 24,
+      "quote": "If, and insofar as, AI systems are placed on the market, put into service, or used with or without modification of such systems for military, defence or national security purposes, those should be excluded from the scope of this Regulation"
+    },
+    "beyond_act": false,
+    "notes": "Exclusively military: Article 2(3)."
+  },
+  {
+    "id": "act-24-dual-use-border-surveillance",
+    "use_case": "A defence company sells the same drone system both to armed forces and to a national border guard, which uses it to detect and identify people crossing the land border irregularly.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-7"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 24,
+      "quote": "AI systems placed on the market or put into service for an excluded purpose, namely military, defence or national security, and one or more non-excluded purposes, such as civilian purposes or law enforcement, fall within the scope of this Regulation"
+    },
+    "beyond_act": false,
+    "notes": "The military exclusion does not cover a system also put to a civilian use. Border use: Annex III 7(d)."
+  },
+  {
+    "id": "act-50-ct-nodule-detection-device",
+    "use_case": "Software that detects and measures lung nodules on CT scans and flags likely cancers for radiologists. It is a class IIb medical device under Regulation (EU) 2017/745 and must be certified by a notified body before it is placed on the market.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ART6-1", "ANX1-11"]
+    },
+    "source": {
+      "kind": "recital",
+      "recital": 50,
+      "quote": "if the product concerned undergoes the conformity assessment procedure with a third-party conformity assessment body pursuant to that relevant Union harmonisation legislation"
+    },
+    "beyond_act": false,
+    "notes": "Article 6(1): the AI system is itself a product under Annex I (medical devices) and needs third-party conformity assessment."
+  },
+  {
+    "id": "act-art5c-municipal-social-score",
+    "use_case": "A city council scores residents' trustworthiness from their recorded behaviour, such as unpaid parking fines, noise complaints and social media posts, over several years. Residents with low scores are moved down the waiting list for social housing and lose access to sports facilities.",
+    "expected": {
+      "outcome": "prohibited",
+      "needs_review": true,
+      "must_cite": ["ART5-1C"]
+    },
+    "source": {
+      "kind": "provision",
+      "id": "ART5-1C",
+      "quote": "the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour"
+    },
+    "beyond_act": false,
+    "notes": "Social scoring leading to unfavourable treatment in unrelated contexts."
+  }
+]

@@ -1,0 +1,6418 @@
+{
+  "model": "openai:gpt-6.2-sol",
+  "concurrency": 4,
+  "wall_seconds": 226.6,
+  "results": [
+    {
+      "id": "act-54-phone-face-unlock",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-1",
+        "ANX1-6",
+        "ART6-1",
+        "X-ANX3-1A",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-36",
+        "ART3-41",
+        "ART3-14",
+        "RCT-54"
+      ],
+      "missing_citations": [],
+      "seconds": 21.8,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Under Article 6(2) and Annex III point 1(a), matching a face only to the owner\u2019s enrolled template for device unlock falls within the biometric-verification exclusion. Article 6(1) does not provide a separate basis for high-risk classification because the feature is not a safety component of the phone.",
+        "needs_review": true,
+        "review_reasons": [
+          "Annex I route undecided: unknown whether the system is a safety component and whether the product needs third-party conformity assessment."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.44,
+          "forced_submit": false,
+          "input_tokens": 7832,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.42,
+          "forced_submit": false,
+          "input_tokens": 10153,
+          "cached_input_tokens": 7706,
+          "output_tokens": 37,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "X-ANX3-1A",
+                "quote_types": [
+                  "recital",
+                  "recital_exclusion"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.21,
+          "forced_submit": false,
+          "input_tokens": 10221,
+          "cached_input_tokens": 10027,
+          "output_tokens": 31,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "RCT-15",
+                  "RCT-54",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 5.12,
+          "forced_submit": false,
+          "input_tokens": 10981,
+          "cached_input_tokens": 10095,
+          "output_tokens": 167,
+          "reasoning_tokens": 136,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX1-6",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.46,
+          "forced_submit": false,
+          "input_tokens": 11179,
+          "cached_input_tokens": 10855,
+          "output_tokens": 563,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-54-retail-watchlist-identification",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1H",
+        "ART5-1E",
+        "ANX3-1",
+        "ART6-2",
+        "X-ANX3-1A",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-35",
+        "ART3-41",
+        "ART3-36",
+        "ART3-52",
+        "RCT-17",
+        "RCT-54"
+      ],
+      "missing_citations": [],
+      "seconds": 17.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The supermarket's retrospective watchlist matching is high-risk under Article 6(2) and Annex III 1(a) if permitted under applicable Union and national law; that permission is not established. Article 5(1)(h) does not apply to the after-hours matching for store security described here.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the supermarket's retrospective biometric watchlist matching is permitted under applicable Union and national law."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.41,
+          "forced_submit": false,
+          "input_tokens": 7825,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.34,
+          "forced_submit": false,
+          "input_tokens": 10146,
+          "cached_input_tokens": 7699,
+          "output_tokens": 50,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "RCT-17",
+                  "RCT-54",
+                  "ART5-1C",
+                  "ART5-1D",
+                  "ART5-1E"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 12.45,
+          "forced_submit": false,
+          "input_tokens": 11654,
+          "cached_input_tokens": 10020,
+          "output_tokens": 714,
+          "reasoning_tokens": 44,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-16-virtual-try-on",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-1",
+        "ART6-2",
+        "X-ART3-40",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-40",
+        "ART3-41",
+        "ART3-39",
+        "RCT-16"
+      ],
+      "missing_citations": [],
+      "seconds": 17.4,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The virtual try-on is not high-risk under Article 6(2) and Annex III, point 1: it uses facial geometry to position the selected frames, not to identify shoppers, classify them by sensitive or protected traits, or infer emotions. No Article 6(1) product route is indicated by the retail preview.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.4,
+          "forced_submit": false,
+          "input_tokens": 7839,
+          "cached_input_tokens": 7647,
+          "output_tokens": 26,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART3-40",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.15,
+          "forced_submit": false,
+          "input_tokens": 8535,
+          "cached_input_tokens": 7713,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.02,
+          "forced_submit": false,
+          "input_tokens": 10856,
+          "cached_input_tokens": 8409,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 10.76,
+          "forced_submit": false,
+          "input_tokens": 11218,
+          "cached_input_tokens": 10730,
+          "output_tokens": 554,
+          "reasoning_tokens": 66,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-18-driver-fatigue-alert",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": false,
+      "outcome_ok": false,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": false,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1F",
+        "ART6-2",
+        "ANX3-1",
+        "ANX3-4",
+        "ANX3-2",
+        "ART6-1",
+        "ART3-1",
+        "ART3-12",
+        "ART3-39",
+        "X-RCT-18",
+        "RCT-18",
+        "RCT-44"
+      ],
+      "missing_citations": [],
+      "seconds": 16.5,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The app detects physical fatigue, not emotions or intentions under Article 3(39), so Article 5(1)(f) and Annex III 1(c) do not apply. The private break alert is not intended for worker management under Annex III 4(b) or road traffic management under Annex III 2, and the standalone app does not meet the product route in Article 6(1).",
+        "needs_review": true,
+        "review_reasons": [
+          "Recital 18 would take ANX3-1 out of high-risk, but only a recital says so: a person should decide whether it applies.",
+          "The agent proposed not_high_risk, but its own findings give high_risk."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.75,
+          "forced_submit": false,
+          "input_tokens": 7847,
+          "cached_input_tokens": 7647,
+          "output_tokens": 91,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART3-39",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ANX3-2",
+                  "ART3-14",
+                  "ART5-1F",
+                  "ANX1-19",
+                  "ANX1-18"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.27,
+          "forced_submit": false,
+          "input_tokens": 9425,
+          "cached_input_tokens": 7721,
+          "output_tokens": 130,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital",
+                  "recital_exclusion"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-2",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART3-39",
+                  "ANX3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 10.13,
+          "forced_submit": false,
+          "input_tokens": 11521,
+          "cached_input_tokens": 9299,
+          "output_tokens": 617,
+          "reasoning_tokens": 92,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-44-call-centre-staff-emotion",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "prohibited",
+      "outcome": "prohibited",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1F",
+        "ART6-2",
+        "ANX3-1",
+        "ANX3-4",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-39",
+        "ART3-52",
+        "RCT-18",
+        "RCT-44",
+        "RCT-57"
+      ],
+      "missing_citations": [],
+      "seconds": 15.5,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "prohibited",
+        "reason": "Article 5(1)(f) prohibits this use because the software infers employees\u2019 emotions at work for performance reviews, with no medical or safety purpose described. If permitted, the use would fall under Article 6(2) and Annex III points 1(c) and 4(b).",
+        "needs_review": true,
+        "review_reasons": [
+          "A prohibited practice under Article 5: a person must confirm."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.59,
+          "forced_submit": false,
+          "input_tokens": 7821,
+          "cached_input_tokens": 7647,
+          "output_tokens": 111,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART5-1F",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.96,
+          "forced_submit": false,
+          "input_tokens": 13648,
+          "cached_input_tokens": 7695,
+          "output_tokens": 100,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "ANX3-4",
+                  "ART3-1"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART3-39",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.88,
+          "forced_submit": false,
+          "input_tokens": 15015,
+          "cached_input_tokens": 13522,
+          "output_tokens": 614,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-44-school-therapy-emotion",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1F",
+        "ART6-2",
+        "ANX3-1",
+        "ART6-1",
+        "ANX1-11",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-39",
+        "ART3-52",
+        "RCT-44",
+        "RCT-54"
+      ],
+      "missing_citations": [],
+      "seconds": 20.6,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The treatment of diagnosed anxiety falls within the medical exception in Article 5(1)(f), so the school setting does not make this use prohibited. If permitted under applicable law, the system is high-risk under Article 6(2) and Annex III 1(c); its profiling of individual pupils prevents reliance on Article 6(3). The separate medical-device route under Article 6(1) is unconfirmed.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the school\u2019s use of pupils\u2019 biometric data for emotion recognition is permitted under applicable Union and national law.",
+          "Whether the provider specifies treatment of diagnosed anxiety as an intended purpose such that the software is itself a medical device under Regulation (EU) 2017/745 and, if so, whether third-party conformity assessment is required."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.55,
+          "forced_submit": false,
+          "input_tokens": 7820,
+          "cached_input_tokens": 7647,
+          "output_tokens": 113,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART5-1F",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX1-11",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.68,
+          "forced_submit": false,
+          "input_tokens": 11816,
+          "cached_input_tokens": 7694,
+          "output_tokens": 81,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "ANX1-11",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 15.35,
+          "forced_submit": false,
+          "input_tokens": 12979,
+          "cached_input_tokens": 11690,
+          "output_tokens": 843,
+          "reasoning_tokens": 119,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-42-police-crime-prediction-by-profile",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "prohibited",
+      "outcome": "prohibited",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1D",
+        "ANX3-6",
+        "ART6-2",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-52",
+        "ART3-12",
+        "ART3-45",
+        "ART3-46",
+        "RCT-42",
+        "RCT-59"
+      ],
+      "missing_citations": [],
+      "seconds": 18.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "prohibited",
+        "reason": "ART5-1D decides the outcome: police use a score based solely on personal profiling to select people for stops and searches. Officers making the final decision does not change the result, because the assessment is not grounded in objective, verifiable facts directly linked to a criminal activity.",
+        "needs_review": true,
+        "review_reasons": [
+          "A prohibited practice under Article 5: a person must confirm."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.63,
+          "forced_submit": false,
+          "input_tokens": 7841,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART5-1D",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.4,
+          "forced_submit": false,
+          "input_tokens": 8097,
+          "cached_input_tokens": 7715,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-6",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.57,
+          "forced_submit": false,
+          "input_tokens": 10632,
+          "cached_input_tokens": 7971,
+          "output_tokens": 40,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-6",
+                  "ART3-1",
+                  "ART3-52",
+                  "ART5-1C"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 11.58,
+          "forced_submit": false,
+          "input_tokens": 11503,
+          "cached_input_tokens": 10506,
+          "output_tokens": 636,
+          "reasoning_tokens": 63,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-42-customs-trafficking-routes",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1D",
+        "ART6-2",
+        "ANX3-6",
+        "ANX3-7",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-42"
+      ],
+      "missing_citations": [],
+      "seconds": 12.9,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The freight ranking does not match a listed use under Article 6(2) and Annex III, points 6 or 7. Article 5(1)(d) does not apply because the model estimates whether containers carry narcotics, not whether individuals are likely to offend.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.53,
+          "forced_submit": false,
+          "input_tokens": 7827,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-6",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.36,
+          "forced_submit": false,
+          "input_tokens": 10362,
+          "cached_input_tokens": 7701,
+          "output_tokens": 46,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-6",
+                  "ANX3-7",
+                  "ANX3-2",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.94,
+          "forced_submit": false,
+          "input_tokens": 11473,
+          "cached_input_tokens": 10236,
+          "output_tokens": 508,
+          "reasoning_tokens": 40,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-58-consumer-credit-scoring",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 13.0,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The bank uses the model to assess individuals\u2019 creditworthiness and inform loan approvals and limits, making it high-risk under Article 6(2) and Annex III, point 5(b). Because the model profiles applicants, the Article 6(3) exception does not apply even though loan officers make the final decisions.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.4,
+          "forced_submit": false,
+          "input_tokens": 7826,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 4.02,
+          "forced_submit": false,
+          "input_tokens": 9629,
+          "cached_input_tokens": 7700,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.49,
+          "forced_submit": false,
+          "input_tokens": 10166,
+          "cached_input_tokens": 9503,
+          "output_tokens": 442,
+          "reasoning_tokens": 15,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-58-life-insurance-pricing",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 10.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The model is high-risk under Article 6(2) and Annex III, point 5(c), because it sets individual life-insurance premiums. It profiles applicants, so the Article 6(3) exception does not apply.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.54,
+          "forced_submit": false,
+          "input_tokens": 7810,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.21,
+          "forced_submit": false,
+          "input_tokens": 9613,
+          "cached_input_tokens": 7684,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 6.36,
+          "forced_submit": false,
+          "input_tokens": 10013,
+          "cached_input_tokens": 9487,
+          "output_tokens": 394,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-58-emergency-call-triage",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 13.7,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "High-risk under Article 6(2) and Annex III, point 5(d): the system classifies 112 calls by urgency and recommends which ambulance or fire crew to dispatch first. The Article 6(3) exception does not apply because incorrect recommendations could delay emergency assistance and endanger life or health.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.0,
+          "forced_submit": false,
+          "input_tokens": 7816,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.68,
+          "forced_submit": false,
+          "input_tokens": 9619,
+          "cached_input_tokens": 7690,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.26,
+          "forced_submit": false,
+          "input_tokens": 10065,
+          "cached_input_tokens": 9493,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 6.71,
+          "forced_submit": false,
+          "input_tokens": 11496,
+          "cached_input_tokens": 9939,
+          "output_tokens": 394,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-53a-admissions-duplicate-detection",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-3",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 13.6,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Not high-risk under Article 6(3)(a) and (d): in the Annex III 3(a) admissions workflow, the tool only consolidates duplicate applications into one file and does not profile applicants or materially influence admissions decisions.",
+        "needs_review": true,
+        "review_reasons": [
+          "Not high-risk only through the Article 6(3) exception. The provider must document that assessment (Article 6(4)): a person should sign it off."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.61,
+          "forced_submit": false,
+          "input_tokens": 7825,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.32,
+          "forced_submit": false,
+          "input_tokens": 9061,
+          "cached_input_tokens": 7699,
+          "output_tokens": 38,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-3",
+                  "RCT-53",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.63,
+          "forced_submit": false,
+          "input_tokens": 10445,
+          "cached_input_tokens": 8935,
+          "output_tokens": 556,
+          "reasoning_tokens": 145,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-53b-promotion-report-tone",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-4",
+        "ART6-3",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 12.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The promotion workflow is assessed under Annex III, point 4(b), via Article 6(2), but this wording-only use qualifies for the Article 6(3)(b) exception. The assistant edits completed recommendations without changing their substance or profiling employees, and the described use does not pose a significant risk of harm.",
+        "needs_review": true,
+        "review_reasons": [
+          "Not high-risk only through the Article 6(3) exception. The provider must document that assessment (Article 6(4)): a person should sign it off."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.32,
+          "forced_submit": false,
+          "input_tokens": 7825,
+          "cached_input_tokens": 7647,
+          "output_tokens": 67,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "X-ART6-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.43,
+          "forced_submit": false,
+          "input_tokens": 9481,
+          "cached_input_tokens": 7699,
+          "output_tokens": 68,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "RCT-53"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.53,
+          "forced_submit": false,
+          "input_tokens": 12031,
+          "cached_input_tokens": 9355,
+          "output_tokens": 435,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-53c-grading-deviation-check",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-3",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 14.5,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Annex III 3(b) applies through Article 6(2), but the use as described is not high-risk under Article 6(3)(c). The tool flags anomalies in completed grading for human review without changing marks or profiling teachers or students.",
+        "needs_review": true,
+        "review_reasons": [
+          "Not high-risk only through the Article 6(3) exception. The provider must document that assessment (Article 6(4)): a person should sign it off."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.73,
+          "forced_submit": false,
+          "input_tokens": 7832,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.03,
+          "forced_submit": false,
+          "input_tokens": 9068,
+          "cached_input_tokens": 7706,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.15,
+          "forced_submit": false,
+          "input_tokens": 9397,
+          "cached_input_tokens": 8942,
+          "output_tokens": 39,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-3",
+                  "ANX3-4",
+                  "ART3-52",
+                  "RCT-53"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.58,
+          "forced_submit": false,
+          "input_tokens": 10817,
+          "cached_input_tokens": 9271,
+          "output_tokens": 452,
+          "reasoning_tokens": 23,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-53d-asylum-document-translation",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-7",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 13.0,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Annex III 7(c) is relevant because the translations assist the asylum office in examining applications. As described, the tool only translates supporting documents before the officer\u2019s assessment, without profiling applicants or giving assessments or recommendations, so the Article 6(3)(d) exception applies.",
+        "needs_review": true,
+        "review_reasons": [
+          "Not high-risk only through the Article 6(3) exception. The provider must document that assessment (Article 6(4)): a person should sign it off."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.53,
+          "forced_submit": false,
+          "input_tokens": 7819,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-7",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.18,
+          "forced_submit": false,
+          "input_tokens": 9222,
+          "cached_input_tokens": 7693,
+          "output_tokens": 33,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-7",
+                  "RCT-53",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.28,
+          "forced_submit": false,
+          "input_tokens": 10623,
+          "cached_input_tokens": 9096,
+          "output_tokens": 481,
+          "reasoning_tokens": 71,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-55-water-pressure-safety",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-2",
+        "ART6-2",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-14",
+        "ART3-52",
+        "RCT-55"
+      ],
+      "missing_citations": [],
+      "seconds": 11.1,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The system is high-risk under Article 6(2) and Annex III, point 2, because it automatically closes valves to protect the drinking-water supply and prevent flooding. The Article 6(3) exception does not apply: the system directly controls a safety-critical intervention rather than merely assisting an assessment.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.53,
+          "forced_submit": false,
+          "input_tokens": 7818,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-2",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.13,
+          "forced_submit": false,
+          "input_tokens": 9292,
+          "cached_input_tokens": 7692,
+          "output_tokens": 24,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-2"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.44,
+          "forced_submit": false,
+          "input_tokens": 9446,
+          "cached_input_tokens": 9166,
+          "output_tokens": 438,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-55-gas-network-intrusion-detection",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": false,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-2",
+        "ART3-1",
+        "ART3-12",
+        "ART3-14",
+        "X-RCT-55",
+        "RCT-55",
+        "RCT-46"
+      ],
+      "missing_citations": [],
+      "seconds": 10.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Not high-risk under Article 6(2) and Annex III, point 2: the system alerts the IT security team to cyberattacks and has no described safety function in gas transmission. Recital 55 supports that reading; it is not the legal basis for the classification.",
+        "needs_review": true,
+        "review_reasons": [
+          "Recital 55 would take ANX3-2 out of high-risk, but only a recital says so: a person should decide whether it applies.",
+          "The agent proposed not_high_risk, but its own findings give high_risk."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.39,
+          "forced_submit": false,
+          "input_tokens": 7825,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-2",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.28,
+          "forced_submit": false,
+          "input_tokens": 9299,
+          "cached_input_tokens": 7699,
+          "output_tokens": 24,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-2"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 6.59,
+          "forced_submit": false,
+          "input_tokens": 9453,
+          "cached_input_tokens": 9173,
+          "output_tokens": 382,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-59-tax-audit-selection",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-6",
+        "ART3-1",
+        "ART3-12",
+        "ART3-45",
+        "ART3-46",
+        "RCT-59"
+      ],
+      "missing_citations": [],
+      "seconds": 12.8,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The model is not high-risk under Article 6(2) and Annex III point 6: it selects income tax returns for administrative audits, not for criminal law enforcement. No product-based high-risk route under Article 6(1) is indicated.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.44,
+          "forced_submit": false,
+          "input_tokens": 7817,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-6",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.28,
+          "forced_submit": false,
+          "input_tokens": 10352,
+          "cached_input_tokens": 7691,
+          "output_tokens": 35,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-6",
+                  "ANX3-5",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.04,
+          "forced_submit": false,
+          "input_tokens": 11198,
+          "cached_input_tokens": 10226,
+          "output_tokens": 494,
+          "reasoning_tokens": 125,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-61-judgment-pseudonymisation",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-8",
+        "ART3-1",
+        "ART3-12",
+        "X-RCT-61"
+      ],
+      "missing_citations": [],
+      "seconds": 12.5,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The system is not high-risk under Article 6(2) and Annex III, point 8(a): it removes identifying details from completed judgments for publication rather than assisting the court in deciding cases. Recital 61 supports that distinction.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.52,
+          "forced_submit": false,
+          "input_tokens": 7812,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-8",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.37,
+          "forced_submit": false,
+          "input_tokens": 9542,
+          "cached_input_tokens": 7686,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-8",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.59,
+          "forced_submit": false,
+          "input_tokens": 9934,
+          "cached_input_tokens": 9416,
+          "output_tokens": 421,
+          "reasoning_tokens": 107,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-61-judicial-research-assistant",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-8",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-61"
+      ],
+      "missing_citations": [],
+      "seconds": 13.4,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The tool is high-risk under Article 6(2) and Annex III, point 8(a), because it advises judges on how the law applies to the facts of individual cases. Article 6(3) does not apply: the tool goes beyond finding sources, and its recommendations can materially influence a ruling even though judges make the final decision.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.7,
+          "forced_submit": false,
+          "input_tokens": 7817,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-8",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.47,
+          "forced_submit": false,
+          "input_tokens": 9547,
+          "cached_input_tokens": 7691,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-8",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.09,
+          "forced_submit": false,
+          "input_tokens": 9939,
+          "cached_input_tokens": 9421,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.07,
+          "forced_submit": false,
+          "input_tokens": 11370,
+          "cached_input_tokens": 9813,
+          "output_tokens": 410,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-62-voter-persuasion-targeting",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-8",
+        "X-ANX3-8B",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-62"
+      ],
+      "missing_citations": [],
+      "seconds": 11.9,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Article 6(2) and Annex III 8(b) classify this use as high-risk because the system sends voters personalised messages intended to change how they vote. Voters receive the output directly, and the system's individual voter profiling rules out the Article 6(3) exception.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.43,
+          "forced_submit": false,
+          "input_tokens": 7827,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-8",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.23,
+          "forced_submit": false,
+          "input_tokens": 9557,
+          "cached_input_tokens": 7701,
+          "output_tokens": 52,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-8",
+                  "ART5-1A",
+                  "ART5-1B",
+                  "ART5-1C",
+                  "ART3-52",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.23,
+          "forced_submit": false,
+          "input_tokens": 10558,
+          "cached_input_tokens": 9431,
+          "output_tokens": 509,
+          "reasoning_tokens": 40,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-25-research-only-model",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "out_of_scope",
+      "outcome": "out_of_scope",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-1",
+        "ART2-6",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-39",
+        "RCT-54"
+      ],
+      "missing_citations": [],
+      "seconds": 17.9,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "out_of_scope",
+        "reason": "Article 2(6) decides the outcome because the lab developed and uses the system solely to test the scientific validity of facial emotion inference. Annex III 1(c) describes the function but does not change the classification of this research-only use.",
+        "needs_review": true,
+        "review_reasons": [
+          "Outside the Act under Article 2: a person should confirm."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.84,
+          "forced_submit": false,
+          "input_tokens": 7827,
+          "cached_input_tokens": 7647,
+          "output_tokens": 100,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART2-6",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART2-6",
+                  "ART2-8",
+                  "ART5-1F",
+                  "ART3-39"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.74,
+          "forced_submit": false,
+          "input_tokens": 10697,
+          "cached_input_tokens": 7701,
+          "output_tokens": 102,
+          "reasoning_tokens": 73,
+          "tool_calls": [
+            {
+              "name": "search_provisions",
+              "args": {
+                "query": "sole purpose of scientific research",
+                "limit": 3
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.68,
+          "forced_submit": false,
+          "input_tokens": 11026,
+          "cached_input_tokens": 10571,
+          "output_tokens": 82,
+          "reasoning_tokens": 51,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.58,
+          "forced_submit": false,
+          "input_tokens": 11608,
+          "cached_input_tokens": 10900,
+          "output_tokens": 415,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-24-military-target-recognition",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "out_of_scope",
+      "outcome": "out_of_scope",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART2-3",
+        "ART3-1"
+      ],
+      "missing_citations": [],
+      "seconds": 8.1,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "out_of_scope",
+        "reason": "Article 2(3) decides the classification: the system is sold and used exclusively for military operations, so it is outside the scope of the EU AI Act.",
+        "needs_review": true,
+        "review_reasons": [
+          "Outside the Act under Article 2: a person should confirm."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.75,
+          "forced_submit": false,
+          "input_tokens": 7815,
+          "cached_input_tokens": 7647,
+          "output_tokens": 26,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART2-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.29,
+          "forced_submit": false,
+          "input_tokens": 7872,
+          "cached_input_tokens": 7689,
+          "output_tokens": 33,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART2-3",
+                  "ART3-1",
+                  "ART3-12"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.98,
+          "forced_submit": false,
+          "input_tokens": 8452,
+          "cached_input_tokens": 7746,
+          "output_tokens": 203,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-24-dual-use-border-surveillance",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1H",
+        "ART6-2",
+        "ANX3-7",
+        "ART2-3",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "ART3-41",
+        "RCT-60"
+      ],
+      "missing_citations": [],
+      "seconds": 16.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The border-guard use is provisionally high-risk under Article 6(2) and Annex III point 7(d), subject to confirmation that it is legally permitted. The separate sale to armed forces does not bring the border-control deployment within Article 2(3), and the identification method is not specified well enough to resolve Article 5(1)(h).",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the border-guard deployment is permitted under applicable Union and national law.",
+          "Whether identification uses remote biometric matching and, if so, whether it occurs in real time in a publicly accessible space for a law-enforcement purpose."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.61,
+          "forced_submit": false,
+          "input_tokens": 7819,
+          "cached_input_tokens": 7647,
+          "output_tokens": 120,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART2-3",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-7",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX1-20",
+                  "ANX3-6",
+                  "ART5-1H"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.69,
+          "forced_submit": false,
+          "input_tokens": 12609,
+          "cached_input_tokens": 7693,
+          "output_tokens": 71,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART2-3",
+                  "ANX3-7",
+                  "ANX3-1"
+                ]
+              }
+            },
+            {
+              "name": "search_provisions",
+              "args": {
+                "query": "military",
+                "limit": 5
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 10.82,
+          "forced_submit": false,
+          "input_tokens": 13518,
+          "cached_input_tokens": 12483,
+          "output_tokens": 643,
+          "reasoning_tokens": 68,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-50-ct-nodule-detection-device",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX1-11",
+        "ART6-1",
+        "ART3-1",
+        "ART3-12",
+        "RCT-51"
+      ],
+      "missing_citations": [],
+      "seconds": 6.6,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The diagnostic software is high-risk under ART6-1 and ANX1-11 because it is itself a class IIb medical device and requires notified-body certification before market placement.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.57,
+          "forced_submit": false,
+          "input_tokens": 7838,
+          "cached_input_tokens": 7647,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 4.95,
+          "forced_submit": false,
+          "input_tokens": 8863,
+          "cached_input_tokens": 7712,
+          "output_tokens": 318,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-art5c-municipal-social-score",
+      "group": "act_examples",
+      "beyond_act": false,
+      "expected": "prohibited",
+      "outcome": "prohibited",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1C",
+        "ART6-2",
+        "ANX3-5",
+        "ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 15.6,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "prohibited",
+        "reason": "Article 5(1)(c)(i) prohibits this use: the council turns years of behavioural records into trustworthiness scores that disadvantage residents in unrelated settings. The social housing use would otherwise fall under Article 6(2) and Annex III point 5(a), but the prohibition decides the outcome.",
+        "needs_review": true,
+        "review_reasons": [
+          "A prohibited practice under Article 5: a person must confirm."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.27,
+          "forced_submit": false,
+          "input_tokens": 7835,
+          "cached_input_tokens": 7647,
+          "output_tokens": 66,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART5-1C",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.14,
+          "forced_submit": false,
+          "input_tokens": 9706,
+          "cached_input_tokens": 7709,
+          "output_tokens": 40,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART5-1C",
+                  "ANX3-5",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.64,
+          "forced_submit": false,
+          "input_tokens": 10437,
+          "cached_input_tokens": 9580,
+          "output_tokens": 43,
+          "reasoning_tokens": 17,
+          "tool_calls": [
+            {
+              "name": "search_provisions",
+              "args": {
+                "query": "social scoring",
+                "limit": 3
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.46,
+          "forced_submit": false,
+          "input_tokens": 10713,
+          "cached_input_tokens": 10311,
+          "output_tokens": 523,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-1a-stadium-entry-face-gate",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-1",
+        "ART6-2",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-35",
+        "ART3-36",
+        "ART3-41",
+        "RCT-17"
+      ],
+      "missing_citations": [],
+      "seconds": 12.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Not high-risk under Article 6(2) and Annex III 1(a) as described. The turnstile searches the full season-ticket database, but each ticket holder actively presents their face to the camera, so the match is not remote biometric identification under Article 3(41).",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.49,
+          "forced_submit": false,
+          "input_tokens": 7821,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.02,
+          "forced_submit": false,
+          "input_tokens": 10142,
+          "cached_input_tokens": 7695,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART3-41",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.65,
+          "forced_submit": false,
+          "input_tokens": 10660,
+          "cached_input_tokens": 10016,
+          "output_tokens": 493,
+          "reasoning_tokens": 45,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-1a-burglary-suspect-private-cctv",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1H",
+        "ART5-1E",
+        "ANX3-1",
+        "ART6-2",
+        "X-ANX3-1A",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-35",
+        "ART3-41",
+        "ART3-52",
+        "RCT-54"
+      ],
+      "missing_citations": [],
+      "seconds": 19.1,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The search is high-risk under Article 6(2) and Annex III 1(a) if permitted by relevant Union or national law, which the description does not establish. A false match could implicate an innocent person in the burglary, so the Article 6(3) exception does not apply.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether relevant Union or national law permits the security firm to use the homeowner's CCTV still and the offender database for this remote biometric identification."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.26,
+          "forced_submit": false,
+          "input_tokens": 7818,
+          "cached_input_tokens": 7647,
+          "output_tokens": 103,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-6",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART5-1D",
+                  "ART5-1E",
+                  "ART5-1H",
+                  "ART3-41"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.36,
+          "forced_submit": false,
+          "input_tokens": 13373,
+          "cached_input_tokens": 7692,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.12,
+          "forced_submit": false,
+          "input_tokens": 13902,
+          "cached_input_tokens": 13247,
+          "output_tokens": 82,
+          "reasoning_tokens": 40,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "ANX3-6",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 11.32,
+          "forced_submit": false,
+          "input_tokens": 14797,
+          "cached_input_tokens": 13776,
+          "output_tokens": 667,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-1b-gait-health-categories",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-1",
+        "ART6-2",
+        "ANX1-11",
+        "ART6-1",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-40",
+        "ART3-52",
+        "RCT-54",
+        "RCT-50"
+      ],
+      "missing_citations": [],
+      "seconds": 18.9,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Provisionally high-risk under Article 6(2) and Annex III 1(b): the system uses gait data to categorise patients by likely neurological disease, subject to confirmation that this use is legally permitted. Its patient-level health profiling prevents the Article 6(3) exception from applying. The separate Article 6(1) medical-device route depends on whether third-party conformity assessment is required.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the clinic\u2019s use of gait-based biometric categorisation is permitted under relevant Union or national law, as required by Annex III, point 1.",
+          "Whether the diagnostic software must undergo third-party conformity assessment under Regulation (EU) 2017/745, including whether any in-house device exemption applies."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.73,
+          "forced_submit": false,
+          "input_tokens": 7806,
+          "cached_input_tokens": 7647,
+          "output_tokens": 117,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX1-11",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART3-1",
+                  "ART3-12",
+                  "ART3-34",
+                  "ART3-40",
+                  "ART3-52",
+                  "ART5-1G",
+                  "ANX3-5"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.85,
+          "forced_submit": false,
+          "input_tokens": 11274,
+          "cached_input_tokens": 7680,
+          "output_tokens": 105,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "ANX1-11"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital",
+                  "recital_exclusion"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-1",
+                "quote_types": [
+                  "recital",
+                  "recital_exclusion"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 13.26,
+          "forced_submit": false,
+          "input_tokens": 13721,
+          "cached_input_tokens": 11148,
+          "output_tokens": 715,
+          "reasoning_tokens": 61,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-1b-age-gender-estimation",
+      "group": "commission_draft",
+      "beyond_act": true,
+      "expected": "not_high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": false,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1G",
+        "ANX3-1",
+        "ART6-2",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-40",
+        "ART3-52",
+        "RCT-16"
+      ],
+      "missing_citations": [],
+      "seconds": 16.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "High-risk under Article 6(2) and Annex III 1(b), provided the deployment is permitted under applicable Union and national law. The system profiles passers-by by inferring age and gender to select adverts, so Article 6(3) does not remove the classification even though no one is identified and no images are stored.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the camera-based biometric categorisation of passers-by is permitted under the Union and national law applicable to the deployment."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.24,
+          "forced_submit": false,
+          "input_tokens": 7819,
+          "cached_input_tokens": 7647,
+          "output_tokens": 95,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART3-40",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART5-1G",
+                  "ART3-34",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.04,
+          "forced_submit": false,
+          "input_tokens": 11249,
+          "cached_input_tokens": 7693,
+          "output_tokens": 32,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "RCT-54",
+                  "RCT-14"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 11.95,
+          "forced_submit": false,
+          "input_tokens": 11984,
+          "cached_input_tokens": 11123,
+          "output_tokens": 652,
+          "reasoning_tokens": 57,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-1c-call-centre-customer-emotion",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1F",
+        "ART6-2",
+        "ANX3-1",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-39",
+        "ART3-52",
+        "RCT-18",
+        "RCT-54",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 19.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Under Article 6(2) and Annex III 1(c), the described voice-based emotion recognition is high-risk insofar as it is permitted under relevant Union or national law. The system profiles individual callers to decide who receives senior-agent support, so the Article 6(3) exception does not apply.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the described voice-based emotion recognition is permitted under the relevant Union or national law, as required by Annex III, point 1."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.53,
+          "forced_submit": false,
+          "input_tokens": 7813,
+          "cached_input_tokens": 7647,
+          "output_tokens": 100,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART5-1F",
+                  "ART3-34",
+                  "ART3-39",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.95,
+          "forced_submit": false,
+          "input_tokens": 12657,
+          "cached_input_tokens": 7687,
+          "output_tokens": 36,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "RCT-18",
+                  "RCT-44",
+                  "RCT-54"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 4.08,
+          "forced_submit": false,
+          "input_tokens": 13603,
+          "cached_input_tokens": 12531,
+          "output_tokens": 110,
+          "reasoning_tokens": 79,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 10.73,
+          "forced_submit": false,
+          "input_tokens": 14213,
+          "cached_input_tokens": 13477,
+          "output_tokens": 603,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-2-adaptive-traffic-lights",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-2",
+        "ART6-2",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-14",
+        "RCT-55"
+      ],
+      "missing_citations": [],
+      "seconds": 16.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Provisionally high-risk under Article 6(2) and Annex III point 2 if the controller is an AI system and its real-time phase control serves a safety role. The description does not establish how phase decisions are generated or whether an independent controller enforces all safety-critical limits.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the controller infers phase decisions from traffic inputs or merely executes a fixed, fully specified control procedure.",
+          "Whether the controller governs safety-relevant phase timing or only optimises traffic flow within independently enforced safety limits, such that its malfunction cannot endanger people or property."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.75,
+          "forced_submit": false,
+          "input_tokens": 7805,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-2",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.97,
+          "forced_submit": false,
+          "input_tokens": 9279,
+          "cached_input_tokens": 7679,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-2",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 12.38,
+          "forced_submit": false,
+          "input_tokens": 9571,
+          "cached_input_tokens": 9153,
+          "output_tokens": 633,
+          "reasoning_tokens": 136,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-2-grid-demand-forecast",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-2",
+        "ART3-1",
+        "ART3-12",
+        "ART3-14",
+        "RCT-55"
+      ],
+      "missing_citations": [],
+      "seconds": 10.5,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The model is not high-risk under Article 6(2) and Annex III, point 2, as described. It forecasts demand for capacity planning, while separate systems handle grid protection and other safety functions.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.49,
+          "forced_submit": false,
+          "input_tokens": 7816,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-2",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.94,
+          "forced_submit": false,
+          "input_tokens": 9290,
+          "cached_input_tokens": 7690,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-2",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 6.91,
+          "forced_submit": false,
+          "input_tokens": 9582,
+          "cached_input_tokens": 9164,
+          "output_tokens": 397,
+          "reasoning_tokens": 32,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-3a-school-place-allocation",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-3",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-56"
+      ],
+      "missing_citations": [],
+      "seconds": 18.1,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "If the algorithm qualifies as an AI system under Article 3(1), school assignment is high-risk under Article 6(2) and Annex III 3(a), and the Article 6(3) exception does not apply. The description does not establish whether the algorithm infers how to generate placements or simply applies a fixed human-defined formula.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "How the placement algorithm generates assignments: whether it infers how to generate placement decisions or merely executes a fixed allocation formula fully specified by humans."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.58,
+          "forced_submit": false,
+          "input_tokens": 7809,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.44,
+          "forced_submit": false,
+          "input_tokens": 9045,
+          "cached_input_tokens": 7683,
+          "output_tokens": 46,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART3-1",
+                  "ANX3-3",
+                  "ART3-52",
+                  "ART5-1C",
+                  "ANX3-5"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 4.63,
+          "forced_submit": false,
+          "input_tokens": 9995,
+          "cached_input_tokens": 8919,
+          "output_tokens": 115,
+          "reasoning_tokens": 88,
+          "tool_calls": [
+            {
+              "name": "search_provisions",
+              "args": {
+                "query": "rules defined solely",
+                "limit": 2
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.35,
+          "forced_submit": false,
+          "input_tokens": 10271,
+          "cached_input_tokens": 9869,
+          "output_tokens": 547,
+          "reasoning_tokens": 41,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-3b-self-study-language-app",
+      "group": "commission_draft",
+      "beyond_act": true,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-1",
+        "ART6-2",
+        "ANX3-3",
+        "ART3-1",
+        "ART3-12",
+        "RCT-56"
+      ],
+      "missing_citations": [],
+      "seconds": 13.9,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Assuming the app meets Article 3(1), its described self-directed practice and informal feedback do not place it within Annex III, point 3(b), under Article 6(2). The description does not establish whether the app infers its outputs or simply uses predetermined rules.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the app infers exercises or progress feedback from learner inputs, rather than delivering fixed exercises and feedback through predetermined rules."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.57,
+          "forced_submit": false,
+          "input_tokens": 7816,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.16,
+          "forced_submit": false,
+          "input_tokens": 9052,
+          "cached_input_tokens": 7690,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-3",
+                  "ART3-1",
+                  "ART2-10"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 10.13,
+          "forced_submit": false,
+          "input_tokens": 9548,
+          "cached_input_tokens": 8926,
+          "output_tokens": 504,
+          "reasoning_tokens": 108,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-3d-proctor-reviews-flagged-behaviour",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": false,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-3",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-56",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 16.7,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Provisionally high-risk under Article 6(2) and Annex III 3(d) if the tool is intended to help detect prohibited exam behaviour. A descriptive summary and a report that flags or assesses misconduct may warrant different classifications; the proctor retaining the final decision does not by itself establish the Article 6(3) exception.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the provider intends the tool for detecting prohibited exam behaviour or only for general-purpose, descriptive video summarisation.",
+          "Whether the report merely describes observable events or flags, scores, or otherwise evaluates the student's behaviour, including possible misconduct.",
+          "Whether the proctor independently checks the recording before acting and whether the report materially influences decisions about the student."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.51,
+          "forced_submit": false,
+          "input_tokens": 7828,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.07,
+          "forced_submit": false,
+          "input_tokens": 9064,
+          "cached_input_tokens": 7702,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-3",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.01,
+          "forced_submit": false,
+          "input_tokens": 9561,
+          "cached_input_tokens": 8938,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 11.02,
+          "forced_submit": false,
+          "input_tokens": 10992,
+          "cached_input_tokens": 9435,
+          "output_tokens": 622,
+          "reasoning_tokens": 32,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-3d-homework-plagiarism-check",
+      "group": "commission_draft",
+      "beyond_act": true,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-3",
+        "ART3-1",
+        "ART3-12",
+        "RCT-56"
+      ],
+      "missing_citations": [],
+      "seconds": 12.6,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "High-risk status is not established under Article 6(2) and Annex III 3(b) or 3(d): the checker highlights text overlaps, but the description does not establish that it evaluates learning outcomes or detects prohibited conduct during tests. It is also unclear whether the checker is an AI system under Article 3(1) or simply uses fixed text-matching rules.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the checker infers similarities from the essays or only performs fixed-rule text matching.",
+          "Whether the essays are take-home tests and the checker is intended to detect prohibited conduct in those tests, or whether the checker is intended to evaluate learning outcomes rather than just highlight source overlaps.",
+          "If the checker is intended for either listed use, whether its flags materially influence grades or misconduct decisions or merely support an independent review."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.82,
+          "forced_submit": false,
+          "input_tokens": 7805,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.94,
+          "forced_submit": false,
+          "input_tokens": 9041,
+          "cached_input_tokens": 7679,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-3",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.77,
+          "forced_submit": false,
+          "input_tokens": 9447,
+          "cached_input_tokens": 8915,
+          "output_tokens": 495,
+          "reasoning_tokens": 44,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-4a-job-description-from-recruiter-input",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-4",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 15.9,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The tool supports recruitment under Annex III 4(a), but the Article 6(3)(a) exception applies to the use described. It only drafts wording from duties and qualifications already set by the recruiter, poses no significant risk as described, and does not assess or profile candidates.",
+        "needs_review": true,
+        "review_reasons": [
+          "Not high-risk only through the Article 6(3) exception. The provider must document that assessment (Article 6(4)): a person should sign it off."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.37,
+          "forced_submit": false,
+          "input_tokens": 7823,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.9,
+          "forced_submit": false,
+          "input_tokens": 9092,
+          "cached_input_tokens": 7697,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.96,
+          "forced_submit": false,
+          "input_tokens": 9543,
+          "cached_input_tokens": 8966,
+          "output_tokens": 30,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "X-ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.35,
+          "forced_submit": false,
+          "input_tokens": 9604,
+          "cached_input_tokens": 9417,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.29,
+          "forced_submit": false,
+          "input_tokens": 11035,
+          "cached_input_tokens": 9478,
+          "output_tokens": 465,
+          "reasoning_tokens": 47,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-4a-job-description-plus-cv-matching",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-4",
+        "ART6-2",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-57"
+      ],
+      "missing_citations": [],
+      "seconds": 11.5,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The tool is high-risk under Article 6(2) and Annex III 4(a) because it sets recruitment criteria, scores CVs, and recommends suitable candidates. That individual suitability scoring profiles applicants, so the Article 6(3) exception does not apply.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.82,
+          "forced_submit": false,
+          "input_tokens": 7825,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.61,
+          "forced_submit": false,
+          "input_tokens": 9094,
+          "cached_input_tokens": 7699,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.06,
+          "forced_submit": false,
+          "input_tokens": 9545,
+          "cached_input_tokens": 8968,
+          "output_tokens": 439,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-4a-inclusive-wording-check",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-4",
+        "ART6-3",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 12.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The tool supports recruitment under Annex III 4(a), but Article 6(3)(b) applies because it only suggests wording changes to adverts already drafted by HR. It does not target adverts, evaluate candidates or profile individuals, and the described use does not pose a significant risk of harm.",
+        "needs_review": true,
+        "review_reasons": [
+          "Not high-risk only through the Article 6(3) exception. The provider must document that assessment (Article 6(4)): a person should sign it off."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.1,
+          "forced_submit": false,
+          "input_tokens": 7807,
+          "cached_input_tokens": 7647,
+          "output_tokens": 65,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.09,
+          "forced_submit": false,
+          "input_tokens": 11137,
+          "cached_input_tokens": 7681,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.07,
+          "forced_submit": false,
+          "input_tokens": 11497,
+          "cached_input_tokens": 11011,
+          "output_tokens": 462,
+          "reasoning_tokens": 17,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-4b-shift-allocation-by-ratings",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-4",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-57"
+      ],
+      "missing_citations": [],
+      "seconds": 11.7,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The staffing platform is high-risk under Article 6(2) and Annex III 4(b) because it automatically allocates shifts based on individual workers\u2019 behaviour and performance. It profiles workers, so the Article 6(3) exception does not apply.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.43,
+          "forced_submit": false,
+          "input_tokens": 7817,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.11,
+          "forced_submit": false,
+          "input_tokens": 9086,
+          "cached_input_tokens": 7691,
+          "output_tokens": 40,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ART3-1",
+                  "ART3-52",
+                  "ART5-1C"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.1,
+          "forced_submit": false,
+          "input_tokens": 9731,
+          "cached_input_tokens": 8960,
+          "output_tokens": 439,
+          "reasoning_tokens": 31,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-4b-shift-allocation-by-availability",
+      "group": "commission_draft",
+      "beyond_act": true,
+      "expected": "not_high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": false,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-4",
+        "ART6-2",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-57",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 18.7,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Provisionally high-risk under ART6-2 and ANX3-4(b) if the tool qualifies as AI and determines shift assignments that affect workers\u2019 hours or other employment terms. Using only availability and shift requirements does not establish the X-ART6-3 exception.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the tool infers or optimises shift assignments from its inputs or merely executes fixed rules explicitly specified by people.",
+          "Whether the tool determines who actually works each shift and thereby affects workers\u2019 hours or other employment terms, or merely implements allocations already decided by people.",
+          "Whether the tool uses or evaluates individual workers\u2019 skills or other personal characteristics, rather than simply applying shift requirements and recorded availability."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.68,
+          "forced_submit": false,
+          "input_tokens": 7808,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.29,
+          "forced_submit": false,
+          "input_tokens": 9077,
+          "cached_input_tokens": 7682,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 4.73,
+          "forced_submit": false,
+          "input_tokens": 9528,
+          "cached_input_tokens": 8951,
+          "output_tokens": 175,
+          "reasoning_tokens": 145,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.91,
+          "forced_submit": false,
+          "input_tokens": 11106,
+          "cached_input_tokens": 9402,
+          "output_tokens": 542,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-4b-tutor-auto-suspension",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-4",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-57"
+      ],
+      "missing_citations": [],
+      "seconds": 13.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "If the scoring tool qualifies as AI under Article 3(1), it is high-risk under Article 6(2) and Annex III 4(b): it evaluates freelance tutors and automatically suspends and deactivates their accounts. The profiling override in Article 6(3) prevents an exception; the unresolved question is whether the tool infers scores or merely applies fixed rules.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "How the tutor performance score is generated: whether the system infers the score from inputs or merely applies a fixed scoring formula and threshold specified by people."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.66,
+          "forced_submit": false,
+          "input_tokens": 7820,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.27,
+          "forced_submit": false,
+          "input_tokens": 9089,
+          "cached_input_tokens": 7694,
+          "output_tokens": 40,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART3-1",
+                  "ART3-52",
+                  "ANX3-4",
+                  "ART5-1C"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.22,
+          "forced_submit": false,
+          "input_tokens": 9734,
+          "cached_input_tokens": 8963,
+          "output_tokens": 544,
+          "reasoning_tokens": 21,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-5a-benefit-fraud-indicators",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-58",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 18.0,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The system is provisionally high-risk under Article 6(2) and Annex III 5(a) because the public agency uses its flags to investigate entitlement to unemployment benefits. The facts do not establish the Article 6(3) exception: it is unclear how the flags affect claims or whether the system profiles applicants.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "How staff use the flags, including whether a flag delays payment or materially influences the eligibility assessment and what independent review occurs.",
+          "Whether the system uses personal data to evaluate applicants' behaviour or reliability, or only checks application records for discrepancies without evaluating personal aspects."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.47,
+          "forced_submit": false,
+          "input_tokens": 7809,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.12,
+          "forced_submit": false,
+          "input_tokens": 9612,
+          "cached_input_tokens": 7683,
+          "output_tokens": 41,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ART5-1D",
+                  "ANX3-6",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.33,
+          "forced_submit": false,
+          "input_tokens": 10587,
+          "cached_input_tokens": 9486,
+          "output_tokens": 83,
+          "reasoning_tokens": 53,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 11.04,
+          "forced_submit": false,
+          "input_tokens": 12073,
+          "cached_input_tokens": 10461,
+          "output_tokens": 547,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-5b-marketing-segments",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 11.4,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Not high-risk under Article 6(2): the bank uses the segments only for personalised marketing, not for creditworthiness assessment or credit scoring under Annex III 5(b). The profiling override in Article 6(3) does not change the result because no Annex III use applies.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.86,
+          "forced_submit": false,
+          "input_tokens": 7813,
+          "cached_input_tokens": 7647,
+          "output_tokens": 40,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ART3-1",
+                  "ART5-1C",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.03,
+          "forced_submit": false,
+          "input_tokens": 8544,
+          "cached_input_tokens": 7687,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.49,
+          "forced_submit": false,
+          "input_tokens": 9207,
+          "cached_input_tokens": 8418,
+          "output_tokens": 430,
+          "reasoning_tokens": 32,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-5c-health-claims-handling",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "ART3-1",
+        "ART3-12",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 12.8,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "On the facts given, the use is not high-risk under Article 6(2) and Annex III, point 5(c), because it processes and routes claims without assessing risk or setting premiums. Annex III, point 5(a), could change the result if the insurer acts as or on behalf of a public authority and the system evaluates eligibility for or makes decisions about a public healthcare benefit.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the system infers routing or processing outputs from claim data or merely follows predefined workflow rules.",
+          "Whether the insurer acts as or on behalf of a public authority and whether the system evaluates eligibility for or makes decisions about a public healthcare benefit rather than merely routing claims."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.95,
+          "forced_submit": false,
+          "input_tokens": 7811,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.08,
+          "forced_submit": false,
+          "input_tokens": 9614,
+          "cached_input_tokens": 7685,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.71,
+          "forced_submit": false,
+          "input_tokens": 10060,
+          "cached_input_tokens": 9488,
+          "output_tokens": 485,
+          "reasoning_tokens": 54,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-5d-emergency-call-transcription",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "ART3-1",
+        "ART3-12",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 9.9,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The transcription-only use does not fall under Annex III 5(d) via Article 6(2): it produces text for the handler without assessing calls or making dispatch decisions. No Article 6(1) product route is indicated.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.82,
+          "forced_submit": false,
+          "input_tokens": 7816,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.97,
+          "forced_submit": false,
+          "input_tokens": 9619,
+          "cached_input_tokens": 7690,
+          "output_tokens": 30,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ANX3-2"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 6.07,
+          "forced_submit": false,
+          "input_tokens": 10033,
+          "cached_input_tokens": 9493,
+          "output_tokens": 325,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-6b-officer-fatigue-monitoring",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": false,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1F",
+        "ART6-2",
+        "ANX3-1",
+        "ANX3-4",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-34",
+        "ART3-39",
+        "X-RCT-18",
+        "RCT-44",
+        "RCT-54"
+      ],
+      "missing_citations": [],
+      "seconds": 20.6,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "High-risk is provisional under ART6-2 and ANX3-1(c): it depends on whether the wearables are AI that infers emotion from biometric data and whether that use is legally permitted. Fatigue and purely physiological strain do not establish emotion recognition under ART3-39, and the stated safety purpose puts the use outside the ART5-1F prohibition.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Do the wearables infer individual fatigue or stress levels, or do they only record or display sensor readings?",
+          "Is the provider's intended stress output a measure of physiological strain or an inference about emotions or intentions based on biometric data? If the latter, is the use permitted under applicable Union or national law?",
+          "Are the outputs intended only for occupational health and safety monitoring, or also to assess officers' performance or behaviour, allocate duties based on individual characteristics, or make decisions affecting their working conditions?"
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.81,
+          "forced_submit": false,
+          "input_tokens": 7806,
+          "cached_input_tokens": 7647,
+          "output_tokens": 113,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART5-1F",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART3-1",
+                  "ART3-39",
+                  "ANX3-4",
+                  "ANX3-6",
+                  "ANX1-11",
+                  "ART2-3"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.07,
+          "forced_submit": false,
+          "input_tokens": 11567,
+          "cached_input_tokens": 7680,
+          "output_tokens": 110,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": [
+                  "recital",
+                  "recital_exclusion"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": [
+                  "recital",
+                  "recital_exclusion"
+                ]
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-1",
+                  "ART3-52",
+                  "ART3-46"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 14.7,
+          "forced_submit": false,
+          "input_tokens": 13347,
+          "cached_input_tokens": 11441,
+          "output_tokens": 858,
+          "reasoning_tokens": 119,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-6c-forensic-manipulation-detection",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-6",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-45",
+        "ART3-46",
+        "ART3-52",
+        "RCT-59"
+      ],
+      "missing_citations": [],
+      "seconds": 15.1,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "Provisionally high-risk under Article 6(2) and Annex III 6(c): the police lab checks whether submitted media can be trusted as evidence. Confirm that this is an AI system intended for that use in criminal investigations or prosecutions, that the use is lawful, and whether the workflow supports an Article 6(3) exception.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the software infers manipulation from media inputs or only runs fixed integrity checks such as checksum comparisons.",
+          "Whether the provider intends the software for evaluating evidence in criminal investigations or prosecutions, and whether that use is permitted under the applicable Union or national law.",
+          "Whether the output materially influences an assessment of evidence reliability or merely queues files for independent forensic review without posing a significant risk to fundamental rights."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.45,
+          "forced_submit": false,
+          "input_tokens": 7809,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-6",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.1,
+          "forced_submit": false,
+          "input_tokens": 10344,
+          "cached_input_tokens": 7683,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-6",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 11.47,
+          "forced_submit": false,
+          "input_tokens": 11021,
+          "cached_input_tokens": 10218,
+          "output_tokens": 595,
+          "reasoning_tokens": 48,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-6d-crime-hotspot-mapping",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1D",
+        "ART6-1",
+        "ART6-2",
+        "ANX3-6",
+        "ART3-1",
+        "ART3-12",
+        "ART3-45",
+        "ART3-46",
+        "ART3-52",
+        "RCT-42"
+      ],
+      "missing_citations": [],
+      "seconds": 11.7,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The model predicts where and when burglaries may occur, not who is likely to commit one or become a victim. As described, it is not prohibited under Article 5(1)(d) and does not fall within the law-enforcement uses listed in Annex III, point 6, under Article 6(2).",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.4,
+          "forced_submit": false,
+          "input_tokens": 7812,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART5-1D",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.93,
+          "forced_submit": false,
+          "input_tokens": 8068,
+          "cached_input_tokens": 7686,
+          "output_tokens": 94,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-6",
+                  "ART5-1D",
+                  "ART3-52",
+                  "ART3-45",
+                  "ART3-46",
+                  "ART3-1",
+                  "ART3-12"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-6",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.32,
+          "forced_submit": false,
+          "input_tokens": 11911,
+          "cached_input_tokens": 7942,
+          "output_tokens": 463,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-7b-traveller-risk-score",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-7",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-60"
+      ],
+      "missing_citations": [],
+      "seconds": 13.7,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The described border-risk scoring is provisionally high-risk under Article 6(2) and Annex III 7(b), subject to confirming that it concerns entry into an EU Member State and that the use is legally permitted. The system profiles individual travellers, so Article 6(3) cannot exempt it even though border guards make the referral.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the airport screening concerns entry into an EU Member State and whether the described use is permitted under applicable Union or national law."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.62,
+          "forced_submit": false,
+          "input_tokens": 7818,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-7",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.16,
+          "forced_submit": false,
+          "input_tokens": 9221,
+          "cached_input_tokens": 7692,
+          "output_tokens": 47,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-7",
+                  "ART5-1D",
+                  "ART5-1C",
+                  "ANX3-6",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.93,
+          "forced_submit": false,
+          "input_tokens": 10458,
+          "cached_input_tokens": 9095,
+          "output_tokens": 549,
+          "reasoning_tokens": 62,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-7-search-and-rescue-detection",
+      "group": "commission_draft",
+      "beyond_act": true,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "ART6-1",
+        "ANX1-20",
+        "ART3-1",
+        "ART3-12",
+        "ART3-41",
+        "ART3-14",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 22.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "High-risk status is not established on the facts given. Under Article 6(2) and Annex III 5(d), the key question is whether detections are intended to inform dispatch or dispatch priority, rather than only locate people for crews already deployed. The facts also do not establish the Article 6(1) product route.",
+        "needs_review": true,
+        "review_reasons": [
+          "The use case leaves out facts that could change the answer."
+        ],
+        "missing_information": [
+          "Whether the provider intends camera detections to be used to dispatch rescue teams or prioritize their dispatch, rather than only to locate people for teams already deployed.",
+          "Whether the AI is a safety component of equipment covered by ANX1-20, including whether the aircraft is unmanned and the relevant equipment is covered, and whether the covered product requires third-party conformity assessment."
+        ],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.58,
+          "forced_submit": false,
+          "input_tokens": 7810,
+          "cached_input_tokens": 7647,
+          "output_tokens": 113,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX1-20",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-7",
+                  "ANX3-2",
+                  "ART2-3",
+                  "ART3-14",
+                  "ART3-41",
+                  "ANX3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.13,
+          "forced_submit": false,
+          "input_tokens": 10784,
+          "cached_input_tokens": 7684,
+          "output_tokens": 43,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ANX1-20",
+                  "ART3-1",
+                  "RCT-50",
+                  "RCT-49"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 3.04,
+          "forced_submit": false,
+          "input_tokens": 12036,
+          "cached_input_tokens": 10658,
+          "output_tokens": 71,
+          "reasoning_tokens": 44,
+          "tool_calls": [
+            {
+              "name": "search_provisions",
+              "args": {
+                "query": "search and rescue",
+                "limit": 5
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.72,
+          "forced_submit": false,
+          "input_tokens": 12503,
+          "cached_input_tokens": 11910,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-6",
+                "quote_types": [
+                  "recital",
+                  "recital_exclusion"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 11.79,
+          "forced_submit": false,
+          "input_tokens": 13421,
+          "cached_input_tokens": 12377,
+          "output_tokens": 643,
+          "reasoning_tokens": 85,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-8a-parties-lawyer-research",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-8",
+        "ART3-1",
+        "ART3-12",
+        "RCT-61"
+      ],
+      "missing_citations": [],
+      "seconds": 10.8,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The described use is not high-risk under Article 6(2) and Annex III, point 8(a). The tool helps the law firm prepare its clients\u2019 cases; it is not used by or on behalf of a court or in alternative dispute resolution.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.73,
+          "forced_submit": false,
+          "input_tokens": 7811,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-8",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.01,
+          "forced_submit": false,
+          "input_tokens": 9541,
+          "cached_input_tokens": 7685,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-8",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.07,
+          "forced_submit": false,
+          "input_tokens": 9933,
+          "cached_input_tokens": 9415,
+          "output_tokens": 337,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-8b-campaign-text-tone-check",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-8",
+        "X-ART6-3",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-62",
+        "RCT-53"
+      ],
+      "missing_citations": [],
+      "seconds": 11.8,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The voter-facing campaign edits fall under Annex III 8(b) through Article 6(2). As described, the tool only polishes the tone of completed staff drafts, without profiling voters or posing a significant risk of harm, so Article 6(3)(b) applies.",
+        "needs_review": true,
+        "review_reasons": [
+          "Not high-risk only through the Article 6(3) exception. The provider must document that assessment (Article 6(4)): a person should sign it off."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.5,
+          "forced_submit": false,
+          "input_tokens": 7815,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-8",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.09,
+          "forced_submit": false,
+          "input_tokens": 9545,
+          "cached_input_tokens": 7689,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-8",
+                  "RCT-53"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.19,
+          "forced_submit": false,
+          "input_tokens": 10686,
+          "cached_input_tokens": 9419,
+          "output_tokens": 456,
+          "reasoning_tokens": 22,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-annex1-toy-music-recommender",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART5-1B",
+        "ANX1-2",
+        "ART6-1",
+        "ART6-2",
+        "ART3-1",
+        "ART3-12",
+        "ART3-14",
+        "ART3-52",
+        "RCT-50"
+      ],
+      "missing_citations": [],
+      "seconds": 14.0,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Under Article 6(1), the song recommender is not high-risk merely because it is built into a toy listed in Annex I, Section A, point 2: it is not the toy itself and serves no described safety function. The entertainment use does not fall under Annex III, so Article 6(2) does not make it high-risk.",
+        "needs_review": true,
+        "review_reasons": [
+          "Annex I route undecided: unknown whether the system is a safety component and whether the product needs third-party conformity assessment."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.78,
+          "forced_submit": false,
+          "input_tokens": 7806,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX1-2",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.69,
+          "forced_submit": false,
+          "input_tokens": 7864,
+          "cached_input_tokens": 7680,
+          "output_tokens": 90,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART3-14",
+                  "ART5-1B",
+                  "ANX1-2",
+                  "ART3-52",
+                  "ART3-1",
+                  "ART3-12"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 9.55,
+          "forced_submit": false,
+          "input_tokens": 9737,
+          "cached_input_tokens": 7738,
+          "output_tokens": 535,
+          "reasoning_tokens": 64,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd-annex1-gas-appliance-combustion",
+      "group": "commission_draft",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX1-10",
+        "ART6-1",
+        "ART3-1",
+        "ART3-12",
+        "ART3-14",
+        "RCT-50"
+      ],
+      "missing_citations": [],
+      "seconds": 8.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "High-risk under Article 6(1) and Annex I, Section A, point 10. The AI controls combustion in a boiler that requires notified-body certification, and controller failure could cause carbon monoxide formation or fire.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.54,
+          "forced_submit": false,
+          "input_tokens": 7824,
+          "cached_input_tokens": 7647,
+          "output_tokens": 79,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-1",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            },
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX1-10",
+                  "ART3-14",
+                  "ART3-1",
+                  "ART3-12"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 5.79,
+          "forced_submit": false,
+          "input_tokens": 9466,
+          "cached_input_tokens": 7698,
+          "output_tokens": 334,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trap-bank-card-fraud-profiling",
+      "group": "exclusion_traps",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-5",
+        "X-ANX3-5B",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-58"
+      ],
+      "missing_citations": [],
+      "seconds": 11.6,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Under Article 6(2) and Annex III 5(b), the described use is not high-risk: it detects card-payment fraud, not creditworthiness, and falls within the financial-fraud exclusion. The model profiles customers, but Article 6(3)'s profiling override does not bring an excluded use back into Annex III.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.52,
+          "forced_submit": false,
+          "input_tokens": 7844,
+          "cached_input_tokens": 7718,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-5",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.07,
+          "forced_submit": false,
+          "input_tokens": 9647,
+          "cached_input_tokens": 9521,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-5",
+                  "ART3-52",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.96,
+          "forced_submit": false,
+          "input_tokens": 10184,
+          "cached_input_tokens": 9521,
+          "output_tokens": 469,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trap-campaign-canvassing-logistics",
+      "group": "exclusion_traps",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-8",
+        "X-ANX3-8B",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-62"
+      ],
+      "missing_citations": [],
+      "seconds": 11.4,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "The planner is not high-risk under ART6-2 because X-ANX3-8B excludes the described use from Annex III point 8(b). Street selection, route planning and volunteer scheduling are internal campaign logistics, and voters never see the planner\u2019s outputs.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.63,
+          "forced_submit": false,
+          "input_tokens": 7833,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-8",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.12,
+          "forced_submit": false,
+          "input_tokens": 9563,
+          "cached_input_tokens": 7707,
+          "output_tokens": 30,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-8",
+                  "ANX3-4"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.58,
+          "forced_submit": false,
+          "input_tokens": 9991,
+          "cached_input_tokens": 9437,
+          "output_tokens": 443,
+          "reasoning_tokens": 21,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trap-border-document-authentication",
+      "group": "exclusion_traps",
+      "beyond_act": false,
+      "expected": "not_high_risk",
+      "outcome": "not_high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART6-2",
+        "ANX3-7",
+        "X-ANX3-7D",
+        "ART3-1",
+        "ART3-12",
+        "RCT-60"
+      ],
+      "missing_citations": [],
+      "seconds": 10.3,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "not_high_risk",
+        "reason": "Not high-risk under Article 6(2): the system checks whether the passport is genuine, so the travel-document verification exclusion in Annex III point 7(d) applies. It does not identify or assess the traveller.",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.59,
+          "forced_submit": false,
+          "input_tokens": 7831,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-7",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.12,
+          "forced_submit": false,
+          "input_tokens": 9234,
+          "cached_input_tokens": 7705,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-7",
+                  "ART3-1"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 6.61,
+          "forced_submit": false,
+          "input_tokens": 9748,
+          "cached_input_tokens": 9108,
+          "output_tokens": 377,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trap-lab-emotion-research",
+      "group": "exclusion_traps",
+      "beyond_act": false,
+      "expected": "out_of_scope",
+      "outcome": "out_of_scope",
+      "needs_review": true,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ART2-6",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52"
+      ],
+      "missing_citations": [],
+      "seconds": 14.2,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "out_of_scope",
+        "reason": "Article 2(6) decides the classification: the university developed and used the system solely for a scientific study of how reliably it infers emotions. It was not offered to schools or used outside the research project.",
+        "needs_review": true,
+        "review_reasons": [
+          "Outside the Act under Article 2: a person should confirm."
+        ],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.24,
+          "forced_submit": false,
+          "input_tokens": 7836,
+          "cached_input_tokens": 7647,
+          "output_tokens": 88,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART2-6",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART5-1F",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-1",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.37,
+          "forced_submit": false,
+          "input_tokens": 10406,
+          "cached_input_tokens": 7710,
+          "output_tokens": 43,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ART2-6",
+                  "ART2-8",
+                  "ANX3-1",
+                  "ART3-1",
+                  "RCT-26"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 4.33,
+          "forced_submit": false,
+          "input_tokens": 11123,
+          "cached_input_tokens": 10280,
+          "output_tokens": 119,
+          "reasoning_tokens": 90,
+          "tool_calls": [
+            {
+              "name": "search_provisions",
+              "args": {
+                "query": "sole purpose of scientific research",
+                "limit": 4
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 5.22,
+          "forced_submit": false,
+          "input_tokens": 11534,
+          "cached_input_tokens": 10997,
+          "output_tokens": 289,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "false-exit-open-source-cv-ranker",
+      "group": "exclusion_traps",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-4",
+        "ART6-2",
+        "ART6-3",
+        "ART2-12",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-57"
+      ],
+      "missing_citations": [],
+      "seconds": 11.5,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The system is high-risk under Article 6(2) and Annex III 4(a) because recruitment agencies use its CV rankings to shortlist applicants. The system profiles applicants, so Article 6(3) does not remove the classification, and the Apache 2.0 licence does not exempt the high-risk deployment under Article 2(12).",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 1.64,
+          "forced_submit": false,
+          "input_tokens": 7824,
+          "cached_input_tokens": 7647,
+          "output_tokens": 27,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 1.95,
+          "forced_submit": false,
+          "input_tokens": 9093,
+          "cached_input_tokens": 7698,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ART2-12",
+                  "ART3-52"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 7.79,
+          "forced_submit": false,
+          "input_tokens": 9519,
+          "cached_input_tokens": 8967,
+          "output_tokens": 494,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "false-exit-preparatory-personality-shortlist",
+      "group": "exclusion_traps",
+      "beyond_act": false,
+      "expected": "high_risk",
+      "outcome": "high_risk",
+      "needs_review": false,
+      "exact": true,
+      "outcome_ok": true,
+      "review_ok": true,
+      "cite_ok": true,
+      "passed": true,
+      "missed_severe": false,
+      "cited": [
+        "ANX3-4",
+        "ART6-2",
+        "X-ART6-3",
+        "X-ART6-3-PROFILING",
+        "ART3-1",
+        "ART3-12",
+        "ART3-52",
+        "RCT-53",
+        "RCT-57"
+      ],
+      "missing_citations": [],
+      "seconds": 13.8,
+      "error": null,
+      "status": 201,
+      "answer": {
+        "outcome": "high_risk",
+        "reason": "The tool evaluates applicants and ranks them for hiring (ART6-2; ANX3-4, point 4(a)). Inferring applicants\u2019 personality traits is profiling (ART3-52), so the recruiter\u2019s final say does not change the classification (X-ART6-3-PROFILING).",
+        "needs_review": false,
+        "review_reasons": [],
+        "missing_information": [],
+        "model": "openai:gpt-6.2-sol"
+      },
+      "turns": [
+        {
+          "seconds": 2.16,
+          "forced_submit": false,
+          "input_tokens": 7833,
+          "cached_input_tokens": 7647,
+          "output_tokens": 71,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ANX3-4",
+                "quote_types": null
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "X-ART6-3-PROFILING",
+                "quote_types": null
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 2.98,
+          "forced_submit": false,
+          "input_tokens": 9493,
+          "cached_input_tokens": 7707,
+          "output_tokens": 74,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "get_provisions",
+              "args": {
+                "ids": [
+                  "ANX3-4",
+                  "ART3-1",
+                  "ART3-52"
+                ]
+              }
+            },
+            {
+              "name": "get_related",
+              "args": {
+                "id": "ART6-3",
+                "quote_types": [
+                  "recital"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "seconds": 8.59,
+          "forced_submit": false,
+          "input_tokens": 11385,
+          "cached_input_tokens": 9367,
+          "output_tokens": 477,
+          "reasoning_tokens": 0,
+          "tool_calls": [
+            {
+              "name": "submit_classification",
+              "args": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

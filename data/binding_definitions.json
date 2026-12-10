@@ -1,0 +1,509 @@
+[
+  {
+    "id": "ART3-1",
+    "provision": "Article 3(1)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ART6-1",
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "(1) ‘AI system’ means a machine-based system that is designed to operate with varying levels of autonomy and that may exhibit adaptiveness after deployment, and that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments;"
+  },
+  {
+    "id": "ART3-2",
+    "provision": "Article 3(2)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ART6-3"
+    ],
+    "parent": null,
+    "content": "(2) ‘risk’ means the combination of the probability of an occurrence of harm and the severity of that harm;"
+  },
+  {
+    "id": "ART3-12",
+    "provision": "Article 3(12)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-1",
+      "ANX3-2",
+      "ANX3-3",
+      "ANX3-4",
+      "ANX3-5",
+      "ANX3-6",
+      "ANX3-7",
+      "ANX3-8"
+    ],
+    "parent": null,
+    "content": "(12) ‘intended purpose’ means the use for which an AI system is intended by the provider, including the specific context and conditions of use, as specified in the information supplied by the provider in the instructions for use, promotional or sales materials and statements, as well as in the technical documentation;"
+  },
+  {
+    "id": "ART3-14",
+    "provision": "Article 3(14)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ART6-1",
+      "ANX3-2"
+    ],
+    "parent": null,
+    "content": "(14) ‘safety component’ means a component of a product or of an AI system which fulfils a safety function for that product or AI system, or the failure or malfunctioning of which endangers the health and safety of persons or property;"
+  },
+  {
+    "id": "ART3-34",
+    "provision": "Article 3(34)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": null,
+    "content": "(34) ‘biometric data’ means personal data resulting from specific technical processing relating to the physical, physiological or behavioural characteristics of a natural person, such as facial images or dactyloscopic data;"
+  },
+  {
+    "id": "ART3-35",
+    "provision": "Article 3(35)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": null,
+    "content": "(35) ‘biometric identification’ means the automated recognition of physical, physiological, behavioural, or psychological human features for the purpose of establishing the identity of a natural person by comparing biometric data of that individual to biometric data of individuals stored in a database;"
+  },
+  {
+    "id": "ART3-36",
+    "provision": "Article 3(36)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": null,
+    "content": "(36) ‘biometric verification’ means the automated, one-to-one verification, including authentication, of the identity of natural persons by comparing their biometric data to previously provided biometric data;"
+  },
+  {
+    "id": "ART3-39",
+    "provision": "Article 3(39)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": null,
+    "content": "(39) ‘emotion recognition system’ means an AI system for the purpose of identifying or inferring emotions or intentions of natural persons on the basis of their biometric data;"
+  },
+  {
+    "id": "ART3-40",
+    "provision": "Article 3(40)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": null,
+    "content": "(40) ‘biometric categorisation system’ means an AI system for the purpose of assigning natural persons to specific categories on the basis of their biometric data, unless it is ancillary to another commercial service and strictly necessary for objective technical reasons;"
+  },
+  {
+    "id": "ART3-41",
+    "provision": "Article 3(41)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-1"
+    ],
+    "parent": null,
+    "content": "(41) ‘remote biometric identification system’ means an AI system for the purpose of identifying natural persons, without their active involvement, typically at a distance through the comparison of a person’s biometric data with the biometric data contained in a reference database;"
+  },
+  {
+    "id": "ART3-45",
+    "provision": "Article 3(45)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-6"
+    ],
+    "parent": null,
+    "content": "(45) ‘law enforcement authority’ means:\n(a) any public authority competent for the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, including the safeguarding against and the prevention of threats to public security; or\n(b) any other body or entity entrusted by Member State law to exercise public authority and public powers for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, including the safeguarding against and the prevention of threats to public security;"
+  },
+  {
+    "id": "ART3-46",
+    "provision": "Article 3(46)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ANX3-6"
+    ],
+    "parent": null,
+    "content": "(46) ‘law enforcement’ means activities carried out by law enforcement authorities or on their behalf for the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, including safeguarding against and preventing threats to public security;"
+  },
+  {
+    "id": "ART3-52",
+    "provision": "Article 3(52)",
+    "quote_type": "binding_definition",
+    "effect": "defines_term",
+    "applies_to": [
+      "ART6-3"
+    ],
+    "parent": null,
+    "content": "(52) ‘profiling’ means profiling as defined in Article 4, point (4), of Regulation (EU) 2016/679;"
+  },
+  {
+    "id": "ART6-1",
+    "provision": "Article 6(1)",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [],
+    "parent": null,
+    "content": "1. Irrespective of whether an AI system is placed on the market or put into service independently of the products referred to in points (a) and (b), that AI system shall be considered to be high-risk where both of the following conditions are fulfilled:\n(a) the AI system is intended to be used as a safety component of a product, or the AI system is itself a product, covered by the Union harmonisation legislation listed in Annex I;\n(b) the product whose safety component pursuant to point (a) is the AI system, or the AI system itself as a product, is required to undergo a third-party conformity assessment, with a view to the placing on the market or the putting into service of that product pursuant to the Union harmonisation legislation listed in Annex I."
+  },
+  {
+    "id": "ART6-2",
+    "provision": "Article 6(2)",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [],
+    "parent": null,
+    "content": "2. In addition to the high-risk AI systems referred to in paragraph 1, AI systems referred to in Annex III shall be considered to be high-risk."
+  },
+  {
+    "id": "ART6-3",
+    "provision": "Article 6(3)",
+    "quote_type": "binding_rule",
+    "effect": "conditional_exception",
+    "applies_to": [
+      "ANX3-1",
+      "ANX3-2",
+      "ANX3-3",
+      "ANX3-4",
+      "ANX3-5",
+      "ANX3-6",
+      "ANX3-7",
+      "ANX3-8"
+    ],
+    "parent": null,
+    "content": "3. By derogation from paragraph 2, an AI system referred to in Annex III shall not be considered to be high-risk where it does not pose a significant risk of harm to the health, safety or fundamental rights of natural persons, including by not materially influencing the outcome of decision making.\nThe first subparagraph shall apply where any of the following conditions is fulfilled:\n(a) the AI system is intended to perform a narrow procedural task;\n(b) the AI system is intended to improve the result of a previously completed human activity;\n(c) the AI system is intended to detect decision-making patterns or deviations from prior decision-making patterns and is not meant to replace or influence the previously completed human assessment, without proper human review; or\n(d) the AI system is intended to perform a preparatory task to an assessment relevant for the purposes of the use cases listed in Annex III.\nNotwithstanding the first subparagraph, an AI system referred to in Annex III shall always be considered to be high-risk where the AI system performs profiling of natural persons."
+  },
+  {
+    "id": "ANX1-1",
+    "provision": "Annex I, Section A, point 1",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "1. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC (OJ L 157, 9.6.2006, p. 24);"
+  },
+  {
+    "id": "ANX1-2",
+    "provision": "Annex I, Section A, point 2",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "2. Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1);"
+  },
+  {
+    "id": "ANX1-3",
+    "provision": "Annex I, Section A, point 3",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "3. Directive 2013/53/EU of the European Parliament and of the Council of 20 November 2013 on recreational craft and personal watercraft and repealing Directive 94/25/EC (OJ L 354, 28.12.2013, p. 90);"
+  },
+  {
+    "id": "ANX1-4",
+    "provision": "Annex I, Section A, point 4",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "4. Directive 2014/33/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to lifts and safety components for lifts (OJ L 96, 29.3.2014, p. 251);"
+  },
+  {
+    "id": "ANX1-5",
+    "provision": "Annex I, Section A, point 5",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "5. Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (OJ L 96, 29.3.2014, p. 309);"
+  },
+  {
+    "id": "ANX1-6",
+    "provision": "Annex I, Section A, point 6",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "6. Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC (OJ L 153, 22.5.2014, p. 62);"
+  },
+  {
+    "id": "ANX1-7",
+    "provision": "Annex I, Section A, point 7",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "7. Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (OJ L 189, 27.6.2014, p. 164);"
+  },
+  {
+    "id": "ANX1-8",
+    "provision": "Annex I, Section A, point 8",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "8. Regulation (EU) 2016/424 of the European Parliament and of the Council of 9 March 2016 on cableway installations and repealing Directive 2000/9/EC (OJ L 81, 31.3.2016, p. 1);"
+  },
+  {
+    "id": "ANX1-9",
+    "provision": "Annex I, Section A, point 9",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "9. Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 March 2016 on personal protective equipment and repealing Council Directive 89/686/EEC (OJ L 81, 31.3.2016, p. 51);"
+  },
+  {
+    "id": "ANX1-10",
+    "provision": "Annex I, Section A, point 10",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "10. Regulation (EU) 2016/426 of the European Parliament and of the Council of 9 March 2016 on appliances burning gaseous fuels and repealing Directive 2009/142/EC (OJ L 81, 31.3.2016, p. 99);"
+  },
+  {
+    "id": "ANX1-11",
+    "provision": "Annex I, Section A, point 11",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "11. Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (OJ L 117, 5.5.2017, p. 1);"
+  },
+  {
+    "id": "ANX1-12",
+    "provision": "Annex I, Section A, point 12",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "12. Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (OJ L 117, 5.5.2017, p. 176)."
+  },
+  {
+    "id": "ANX1-13",
+    "provision": "Annex I, Section B, point 13",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "13. Regulation (EC) No 300/2008 of the European Parliament and of the Council of 11 March 2008 on common rules in the field of civil aviation security and repealing Regulation (EC) No 2320/2002 (OJ L 97, 9.4.2008, p. 72);"
+  },
+  {
+    "id": "ANX1-14",
+    "provision": "Annex I, Section B, point 14",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "14. Regulation (EU) No 168/2013 of the European Parliament and of the Council of 15 January 2013 on the approval and market surveillance of two- or three-wheel vehicles and quadricycles (OJ L 60, 2.3.2013, p. 52);"
+  },
+  {
+    "id": "ANX1-15",
+    "provision": "Annex I, Section B, point 15",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "15. Regulation (EU) No 167/2013 of the European Parliament and of the Council of 5 February 2013 on the approval and market surveillance of agricultural and forestry vehicles (OJ L 60, 2.3.2013, p. 1);"
+  },
+  {
+    "id": "ANX1-16",
+    "provision": "Annex I, Section B, point 16",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "16. Directive 2014/90/EU of the European Parliament and of the Council of 23 July 2014 on marine equipment and repealing Council Directive 96/98/EC (OJ L 257, 28.8.2014, p. 146);"
+  },
+  {
+    "id": "ANX1-17",
+    "provision": "Annex I, Section B, point 17",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "17. Directive (EU) 2016/797 of the European Parliament and of the Council of 11 May 2016 on the interoperability of the rail system within the European Union (OJ L 138, 26.5.2016, p. 44);"
+  },
+  {
+    "id": "ANX1-18",
+    "provision": "Annex I, Section B, point 18",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "18. Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC (OJ L 151, 14.6.2018, p. 1);"
+  },
+  {
+    "id": "ANX1-19",
+    "provision": "Annex I, Section B, point 19",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "19. Regulation (EU) 2019/2144 of the European Parliament and of the Council of 27 November 2019 on type-approval requirements for motor vehicles and their trailers, and systems, components and separate technical units intended for such vehicles, as regards their general safety and the protection of vehicle occupants and vulnerable road users, amending Regulation (EU) 2018/858 of the European Parliament and of the Council and repealing Regulations (EC) No 78/2009, (EC) No 79/2009 and (EC) No 661/2009 of the European Parliament and of the Council and Commission Regulations (EC) No 631/2009, (EU) No 406/2010, (EU) No 672/2010, (EU) No 1003/2010, (EU) No 1005/2010, (EU) No 1008/2010, (EU) No 1009/2010, (EU) No 19/2011, (EU) No 109/2011, (EU) No 458/2011, (EU) No 65/2012, (EU) No 130/2012, (EU) No 347/2012, (EU) No 351/2012, (EU) No 1230/2012 and (EU) 2015/166 (OJ L 325, 16.12.2019, p. 1);"
+  },
+  {
+    "id": "ANX1-20",
+    "provision": "Annex I, Section B, point 20",
+    "quote_type": "binding_rule",
+    "effect": "product_law_list",
+    "applies_to": [
+      "ART6-1"
+    ],
+    "parent": null,
+    "content": "20. Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 (OJ L 212, 22.8.2018, p. 1), in so far as the design, production and placing on the market of aircrafts referred to in Article 2(1), points (a) and (b) thereof, where it concerns unmanned aircraft and their engines, propellers, parts and equipment to control them remotely, are concerned."
+  },
+  {
+    "id": "ANX3-INTRO",
+    "provision": "Annex III, introductory sentence",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:"
+  },
+  {
+    "id": "ANX3-1",
+    "provision": "Annex III, point 1",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "1. Biometrics, in so far as their use is permitted under relevant Union or national law:\n(a) remote biometric identification systems.\nThis shall not include AI systems intended to be used for biometric verification the sole purpose of which is to confirm that a specific natural person is the person he or she claims to be;\n(b) AI systems intended to be used for biometric categorisation, according to sensitive or protected attributes or characteristics based on the inference of those attributes or characteristics;\n(c) AI systems intended to be used for emotion recognition."
+  },
+  {
+    "id": "ANX3-2",
+    "provision": "Annex III, point 2",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "2. Critical infrastructure: AI systems intended to be used as safety components in the management and operation of critical digital infrastructure, road traffic, or in the supply of water, gas, heating or electricity."
+  },
+  {
+    "id": "ANX3-3",
+    "provision": "Annex III, point 3",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "3. Education and vocational training:\n(a) AI systems intended to be used to determine access or admission or to assign natural persons to educational and vocational training institutions at all levels;\n(b) AI systems intended to be used to evaluate learning outcomes, including when those outcomes are used to steer the learning process of natural persons in educational and vocational training institutions at all levels;\n(c) AI systems intended to be used for the purpose of assessing the appropriate level of education that an individual will receive or will be able to access, in the context of or within educational and vocational training institutions at all levels;\n(d) AI systems intended to be used for monitoring and detecting prohibited behaviour of students during tests in the context of or within educational and vocational training institutions at all levels."
+  },
+  {
+    "id": "ANX3-4",
+    "provision": "Annex III, point 4",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "4. Employment, workers’ management and access to self-employment:\n(a) AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates;\n(b) AI systems intended to be used to make decisions affecting terms of work-related relationships, the promotion or termination of work-related contractual relationships, to allocate tasks based on individual behaviour or personal traits or characteristics or to monitor and evaluate the performance and behaviour of persons in such relationships."
+  },
+  {
+    "id": "ANX3-5",
+    "provision": "Annex III, point 5",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "5. Access to and enjoyment of essential private services and essential public services and benefits:\n(a) AI systems intended to be used by public authorities or on behalf of public authorities to evaluate the eligibility of natural persons for essential public assistance benefits and services, including healthcare services, as well as to grant, reduce, revoke, or reclaim such benefits and services;\n(b) AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud;\n(c) AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance;\n(d) AI systems intended to evaluate and classify emergency calls by natural persons or to be used to dispatch, or to establish priority in the dispatching of, emergency first response services, including by police, firefighters and medical aid, as well as of emergency healthcare patient triage systems."
+  },
+  {
+    "id": "ANX3-6",
+    "provision": "Annex III, point 6",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "6. Law enforcement, in so far as their use is permitted under relevant Union or national law:\n(a) AI systems intended to be used by or on behalf of law enforcement authorities, or by Union institutions, bodies, offices or agencies in support of law enforcement authorities or on their behalf to assess the risk of a natural person becoming the victim of criminal offences;\n(b) AI systems intended to be used by or on behalf of law enforcement authorities or by Union institutions, bodies, offices or agencies in support of law enforcement authorities as polygraphs or similar tools;\n(c) AI systems intended to be used by or on behalf of law enforcement authorities, or by Union institutions, bodies, offices or agencies, in support of law enforcement authorities to evaluate the reliability of evidence in the course of the investigation or prosecution of criminal offences;\n(d) AI systems intended to be used by law enforcement authorities or on their behalf or by Union institutions, bodies, offices or agencies in support of law enforcement authorities for assessing the risk of a natural person offending or re-offending not solely on the basis of the profiling of natural persons as referred to in Article 3(4) of Directive (EU) 2016/680, or to assess personality traits and characteristics or past criminal behaviour of natural persons or groups;\n(e) AI systems intended to be used by or on behalf of law enforcement authorities or by Union institutions, bodies, offices or agencies in support of law enforcement authorities for the profiling of natural persons as referred to in Article 3(4) of Directive (EU) 2016/680 in the course of the detection, investigation or prosecution of criminal offences."
+  },
+  {
+    "id": "ANX3-7",
+    "provision": "Annex III, point 7",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "7. Migration, asylum and border control management, in so far as their use is permitted under relevant Union or national law:\n(a) AI systems intended to be used by or on behalf of competent public authorities or by Union institutions, bodies, offices or agencies as polygraphs or similar tools;\n(b) AI systems intended to be used by or on behalf of competent public authorities or by Union institutions, bodies, offices or agencies to assess a risk, including a security risk, a risk of irregular migration, or a health risk, posed by a natural person who intends to enter or who has entered into the territory of a Member State;\n(c) AI systems intended to be used by or on behalf of competent public authorities or by Union institutions, bodies, offices or agencies to assist competent public authorities for the examination of applications for asylum, visa or residence permits and for associated complaints with regard to the eligibility of the natural persons applying for a status, including related assessments of the reliability of evidence;\n(d) AI systems intended to be used by or on behalf of competent public authorities, or by Union institutions, bodies, offices or agencies, in the context of migration, asylum or border control management, for the purpose of detecting, recognising or identifying natural persons, with the exception of the verification of travel documents."
+  },
+  {
+    "id": "ANX3-8",
+    "provision": "Annex III, point 8",
+    "quote_type": "binding_rule",
+    "effect": "high_risk",
+    "applies_to": [
+      "ART6-2"
+    ],
+    "parent": null,
+    "content": "8. Administration of justice and democratic processes:\n(a) AI systems intended to be used by a judicial authority or on their behalf to assist a judicial authority in researching and interpreting facts and the law and in applying the law to a concrete set of facts, or to be used in a similar way in alternative dispute resolution;\n(b) AI systems intended to be used for influencing the outcome of an election or referendum or the voting behaviour of natural persons in the exercise of their vote in elections or referenda. This does not include AI systems to the output of which natural persons are not directly exposed, such as tools used to organise, optimise or structure political campaigns from an administrative or logistical point of view."
+  }
+]

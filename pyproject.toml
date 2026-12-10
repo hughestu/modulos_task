@@ -1,0 +1,43 @@
+[project]
+name = "modulos-task"
+version = "0.1.0"
+description = "High-risk text classifier (FastAPI + SQLite + LangChain)"
+authors = [
+    {name = "Turlough Hughes", email = "hughestu@tcd.ie"}
+]
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "fastapi (>=0.167.0,<0.168.0)",
+    "uvicorn (>=0.56.0,<0.57.0)",
+    "pydantic (>=2.14.4,<3.0.0)",
+    "pydantic-settings (>=2.16.4,<3.0.0)",
+    "sqlalchemy[asyncio] (>=2.1.10,<3.0.0)",
+    "aiosqlite (>=0.22.1,<0.23.0)",  # async SQLite driver used by the app
+    "alembic (>=1.20.1,<2.0.0)",  # uses the stdlib sqlite3 driver
+    "langchain (>=1.5.3,<2.0.0)",
+    "langchain-openai (>=1.8.8,<2.0.0)",
+]
+
+[tool.poetry]
+# Application, not a library: dependencies only, no installable package.
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.17.7"
+pyright = "^1.1.414"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 88
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pyright]
+typeCheckingMode = "strict"
+extraPaths = ["src"]

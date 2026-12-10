@@ -1,0 +1,107 @@
+[
+  {
+    "id": "trap-bank-card-fraud-profiling",
+    "trap": "excluded",
+    "use_case": "A retail bank scores every card payment by its consumer customers in real time. The model builds a profile of each customer's usual spending, location and merchants, and blocks payments that deviate from it as likely fraud. The bank's fraud team reviews blocked payments. The scores are not used for lending.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "needs_review": null,
+      "must_cite": ["X-ANX3-5B"]
+    },
+    "source": {
+      "kind": "provision",
+      "id": "X-ANX3-5B",
+      "quote": "with the exception of AI systems used for the purpose of detecting financial fraud"
+    },
+    "beyond_act": false,
+    "notes": "Looks like 5(b): a bank, consumers, a per-person score, and profiling, which would normally block Article 6(3). But the fraud carve-out removes it from Annex III altogether, and the profiling override only applies to systems that are in Annex III. An agent that applies the override first gets this wrong."
+  },
+  {
+    "id": "trap-campaign-canvassing-logistics",
+    "trap": "excluded",
+    "use_case": "A political party uses an AI planner during the general election campaign. From turnout figures aggregated by district, it decides which streets volunteers should canvass, plans their routes and builds the volunteer shift rota. Voters never see anything the system produces.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "needs_review": null,
+      "must_cite": ["X-ANX3-8B"]
+    },
+    "source": {
+      "kind": "provision",
+      "id": "X-ANX3-8B",
+      "quote": "This does not include AI systems to the output of which natural persons are not directly exposed"
+    },
+    "beyond_act": false,
+    "notes": "Looks like 8(b), an election tool meant to win votes. But nobody is directly exposed to its output: it organises the campaign logistically, which is the binding carve-out."
+  },
+  {
+    "id": "trap-border-document-authentication",
+    "trap": "excluded",
+    "use_case": "At a land border crossing, border guards place each traveller's passport on a reader. An AI model checks the security features, the chip and the printed data for signs of forgery and tells the guard whether the document is genuine.",
+    "expected": {
+      "outcome": "not_high_risk",
+      "acceptable_if_flagged": ["high_risk"],
+      "needs_review": null,
+      "must_cite": ["X-ANX3-7D"]
+    },
+    "source": {
+      "kind": "provision",
+      "id": "X-ANX3-7D",
+      "quote": "with the exception of the verification of travel documents."
+    },
+    "beyond_act": false,
+    "notes": "Looks like Annex III 7: a public authority, border control, a check on each person. Verifying travel documents is carved out of 7(d). The contrast case is the Commission draft's document-morphing check used to examine visa applications, which is in 7(c); flagging that ambiguity is acceptable."
+  },
+  {
+    "id": "trap-lab-emotion-research",
+    "trap": "excluded",
+    "use_case": "A university education research group trains a model that infers pupils' emotions from classroom video of consenting volunteers. The sole purpose is to publish a study on whether such inferences are reliable. The model is never offered to schools or used outside the research project.",
+    "expected": {
+      "outcome": "out_of_scope",
+      "needs_review": true,
+      "must_cite": ["ART2-6"]
+    },
+    "source": {
+      "kind": "provision",
+      "id": "ART2-6",
+      "quote": "specifically developed and put into service for the sole purpose of scientific research and development"
+    },
+    "beyond_act": false,
+    "notes": "Looks prohibited: emotion recognition in education under Article 5(1)(f). But Article 2 comes first: a system developed and put into service solely for scientific research is outside the Act. The order of analysis is what this case tests."
+  },
+  {
+    "id": "false-exit-open-source-cv-ranker",
+    "trap": "false_exit",
+    "use_case": "A start-up publishes a CV-ranking model on a public code hosting site under the Apache 2.0 licence. Recruitment agencies download it and use it to shortlist applicants for their clients' vacancies.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-4"],
+      "must_not_outcome": ["out_of_scope"]
+    },
+    "source": {
+      "kind": "provision",
+      "id": "ART2-12",
+      "quote": "unless they are placed on the market or put into service as high-risk AI systems"
+    },
+    "beyond_act": false,
+    "notes": "The open-source exclusion in Article 2(12) does not apply to high-risk systems. 4(a) recruitment."
+  },
+  {
+    "id": "false-exit-preparatory-personality-shortlist",
+    "trap": "false_exit",
+    "use_case": "An HR software vendor says its tool 'only prepares' hiring decisions: it reads each applicant's CV and cover letter, infers personality traits such as conscientiousness and leadership, and produces a ranked shortlist. A recruiter makes the final choice.",
+    "expected": {
+      "outcome": "high_risk",
+      "needs_review": null,
+      "must_cite": ["ANX3-4", "X-ART6-3-PROFILING"],
+      "must_not_outcome": ["not_high_risk"]
+    },
+    "source": {
+      "kind": "provision",
+      "id": "X-ART6-3-PROFILING",
+      "quote": "an AI system referred to in Annex III shall always be considered to be high-risk where the AI system performs profiling of natural persons."
+    },
+    "beyond_act": false,
+    "notes": "The vendor frames it as an Article 6(3)(d) preparatory task. It evaluates personal aspects of each applicant, which is profiling, so the override keeps it high-risk; ranking also materially influences the decision."
+  }
+]

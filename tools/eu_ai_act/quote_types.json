@@ -1,0 +1,60 @@
+{
+  "quote_types": {
+    "binding_rule": {
+      "binding": true,
+      "can_decide_alone": true,
+      "meaning": "Operative text of Article 6 or Annexes I and III. Decides whether a use case is high-risk."
+    },
+    "binding_definition": {
+      "binding": true,
+      "can_decide_alone": false,
+      "meaning": "Article 3 definition of a term a rule depends on. Settles what the term covers; cite it alongside the rule that uses it."
+    },
+    "binding_exclusion": {
+      "binding": true,
+      "can_decide_alone": true,
+      "meaning": "Operative text that takes a system out of the Act (Article 2) or out of high-risk (a carve-out in Article 3, Article 6(3) or Annex III)."
+    },
+    "binding_override": {
+      "binding": true,
+      "can_decide_alone": true,
+      "meaning": "Operative text that cancels an exclusion. Article 6(3): a system that profiles natural persons stays high-risk."
+    },
+    "binding_prohibition": {
+      "binding": true,
+      "can_decide_alone": true,
+      "meaning": "Article 5(1) prohibited practice. A match means the use is banned, which is a different outcome from high-risk."
+    },
+    "recital": {
+      "binding": false,
+      "can_decide_alone": false,
+      "meaning": "Recital explaining a binding provision. Supporting reasoning only; never the legal basis of a finding."
+    },
+    "recital_exclusion": {
+      "binding": false,
+      "can_decide_alone": false,
+      "meaning": "Carve-out stated only in a recital. Strong evidence of intent, not law: a finding that rests on it alone needs human review."
+    }
+  },
+  "effects": {
+    "high_risk": "Matching this provision makes the use case high-risk (Article 6(1) needs both of its conditions; Annex III needs a listed use).",
+    "product_law_list": "Annex I legislation. Relevant only through Article 6(1): the AI is a safety component of, or is, a product under this law that needs third-party conformity assessment.",
+    "conditional_exception": "Article 6(3) as a whole: an Annex III system is not high-risk if a listed condition holds, unless it profiles.",
+    "defines_term": "Defines a term used by the provisions in applies_to.",
+    "out_of_scope": "The Act does not apply, so the use case is neither high-risk nor prohibited under it.",
+    "no_exit_for_high_risk": "Looks like an exclusion but does not remove high-risk or prohibited systems (Article 2(12), open source).",
+    "not_high_risk": "Removes the matched case from the high-risk provisions in applies_to.",
+    "stays_high_risk": "Cancels the exclusions in applies_to: the use case remains high-risk.",
+    "prohibited": "The practice is banned under Article 5.",
+    "interprets": "Explains the provisions in applies_to; supporting reasoning only."
+  },
+  "fields": {
+    "id": "Stable identifier, used in applies_to and parent.",
+    "provision": "Citation as it should be shown to the user.",
+    "quote_type": "Key into quote_types.",
+    "effect": "Key into effects.",
+    "applies_to": "Ids of the provisions this quote defines, explains, excludes from or overrides. 'ALL' means the whole Act.",
+    "parent": "For a clause cut from a longer provision, the id of that provision; otherwise null.",
+    "content": "Verbatim text of the Act (footnote markers removed; one line per paragraph or point)."
+  }
+}

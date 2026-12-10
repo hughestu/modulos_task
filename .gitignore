@@ -1,0 +1,29 @@
+# Tooling artifacts
+__pycache__/
+.venv/
+/.pytest_cache/
+/.ruff_cache/
+/.vscode/
+
+# Local data: the SQLite database only. The EU AI Act JSON datasets in data/ are tracked.
+/data/*.db
+/data/*.db-*
+
+# Env & secrets
+*.env
+.env*
+!/.env.example
+*.pem
+*.key
+secrets*
+credentials*.json
+.claude/settings.local.json
+
+# Logs, editors, OS
+*.log
+/.idea/
+/.mypy_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
